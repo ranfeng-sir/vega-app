@@ -1,0 +1,126 @@
+name: Build zh-CN APK
+
+# 为汉化分支构建可直接安装的 release APK（无需仓库 secrets）。
+# 首次运行会从源码编译 FFmpeg（约 20-40 分钟），之后命中缓存会快很多。
+on:
+  push:
+    branches: [zh-cn]
+  workflow_dispatch:
+
+concurrency:
+  group: zh-cn-build-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  ffmpeg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: android-actions/setup-android@v3
+        with:
+          # 与上游 action-build.yml 保持一致：默认包列表包含已废弃的 tools
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: false
+      - uses: ./.github/actions/ffmpeg
+      - name: Upload FFmpeg native libraries
+        uses: actions/upload-artifact@v4
+        with:
+          name: ffmpeg-native
+          path: .native/ffmpeg
+          retention-days: 7
+
+  apk:
+    needs: ffmpeg
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+      APP_VARIANT: standalone
+      # 使用仓库自带的 debug keystore 给 release 包签名，保证各次构建签名一致
+      MYAPP_UPLOAD_STORE_FILE: ${{ github.workspace }}/debug.keystore
+      MYAPP_UPLOAD_STORE_PASSWORD: android
+      MYAPP_UPLOAD_KEY_ALIAS: androiddebugkey
+      MYAPP_UPLOAD_KEY_PASSWORD: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: false
+
+      - name: Install Android SDK packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          for pkg in \
+            'platforms;android-35' \
+            'platforms;android-36' \
+            'platforms;android-37' \
+            'build-tools;35.0.0' \
+            'build-tools;36.0.0' \
+            'cmake;3.22.1' \
+            'ndk;27.2.12479018'; do
+            echo "Installing $pkg"
+            sdkmanager --install "$pkg" > /dev/null || echo "Skip $pkg"
+          done
+          echo "ANDROID_NDK_ROOT=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
+
+      - name: Verify signing keystore
+        shell: bash
+        run: keytool -list -keystore debug.keystore -storepass "$MYAPP_UPLOAD_STORE_PASSWORD" -alias "$MYAPP_UPLOAD_KEY_ALIAS" > /dev/null
+
+      - name: Download FFmpeg native libraries
+        uses: actions/download-artifact@v4
+        with:
+          name: ffmpeg-native
+          path: .native/ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate Android project
+        run: npm run build:sandbox && npx expo prebuild --platform android --clean --no-install
+
+      - name: Build release APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          chmod +x android/gradlew
+          cd android
+          ./gradlew :app:assembleRelease \
+            --no-daemon --max-workers=2 --console=plain --stacktrace \
+            '-Dorg.gradle.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=768m -XX:+UseSerialGC' \
+            -Pkotlin.compiler.execution.strategy=in-process
+
+      - name: Verify and collect APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          ls -la android/app/build/outputs/apk/release/
+          mkdir -p apk-out
+          for apk in android/app/build/outputs/apk/release/*.apk; do
+            python3 scripts/check-ffmpeg-abis.py "$apk"
+          done
+          cp android/app/build/outputs/apk/release/*.apk "apk-out/vega-zh-cn-v${GITHUB_SHA::7}.apk"
+          ls -la apk-out
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vega-zh-cn-apk
+          path: apk-out/*.apk
+          retention-days: 30
