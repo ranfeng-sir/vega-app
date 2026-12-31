@@ -1,6 +1,7 @@
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import React, {useState} from 'react';
-import {Pressable, ScrollView, Text, View, type ViewStyle} from 'react-native';
+import {Pressable, ScrollView,  View, type ViewStyle} from 'react-native';
+import {I18nText as Text} from './I18nText';
 import MaterialDialogSurface from './MaterialDialogSurface';
 import {useM3Colors} from '../../theme/M3PaletteContext';
 

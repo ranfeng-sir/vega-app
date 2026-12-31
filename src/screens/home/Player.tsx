@@ -25,7 +25,8 @@ import {languageLabel, shortLanguageLabel} from '../../lib/player/languageLabel'
 import {usePlayerControlAnimations} from '../../components/media-console/hooks/usePlayerControlAnimations';
 import {isRemotePlaybackCanceled} from '../../lib/remote/remotePlaybackErrors';
 import React, {useEffect, useState, useRef, useCallback, useMemo} from 'react';
-import {Share, Animated as NativeAnimated, AppState, NativeModules, DeviceEventEmitter, AppStateStatus, BackHandler, FlatList, findNodeHandle, Image, Pressable, ScrollView, Text, TouchableOpacity, View, Platform, TouchableNativeFeedback, Modal, UIManager, useWindowDimensions, type LayoutChangeEvent} from 'react-native';
+import {Share, Animated as NativeAnimated, AppState, NativeModules, DeviceEventEmitter, AppStateStatus, BackHandler, FlatList, findNodeHandle, Image, Pressable, ScrollView,  TouchableOpacity, View, Platform, TouchableNativeFeedback, Modal, UIManager, useWindowDimensions, type LayoutChangeEvent} from 'react-native';
+import {I18nText as Text} from '../../components/ui/I18nText';
 import {Toast} from '../../platform/feedback';
 import Animated, {
   FadeIn,

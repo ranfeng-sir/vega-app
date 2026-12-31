@@ -1,4 +1,5 @@
-import { View, Text, Dimensions, StyleSheet } from 'react-native';
+import { View,  Dimensions, StyleSheet } from 'react-native';
+import {I18nText as Text} from '../../ui/I18nText';
 import type { LayoutChangeEvent } from 'react-native';
 import React, { useState, useRef, useEffect, useCallback, useMemo } from 'react';
 import Animated, {

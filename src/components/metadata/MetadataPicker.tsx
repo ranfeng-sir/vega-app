@@ -25,6 +25,7 @@ import {
   fetchIMDbSuggestions,
   type IMDbSuggestion,
 } from '../../lib/services/imdbSuggestions';
+import {translate} from '../../lib/i18n';
 
 export function ImportAction({
   label,
@@ -202,7 +203,7 @@ export function MetadataPicker({
         <>
           <TextInput
             accessibilityLabel="Search movie or series"
-            placeholder="Search movie or series"
+            placeholder={translate("Search movie or series")}
             placeholderTextColor={colors.onSurfaceVariant}
             value={query}
             onChangeText={setQuery}
@@ -295,7 +296,7 @@ export function MetadataPicker({
           </AppText>
           <TextInput
             accessibilityLabel="Enter IMDb ID"
-            placeholder="tt0944947"
+            placeholder={translate("tt0944947")}
             placeholderTextColor={colors.onSurfaceVariant}
             value={imdbId}
             onChangeText={setImdbId}
@@ -314,7 +315,7 @@ export function MetadataPicker({
             autoCorrect={false}
           />
           <DropdownField
-            placeholder="Media type"
+            placeholder={translate("Media type")}
             options={['series', 'movie'] as const}
             value={type}
             getKey={v => v}

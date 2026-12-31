@@ -1,5 +1,6 @@
 import React from 'react';
-import {Text, View} from 'react-native';
+import { View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import {settingsStorage} from '../lib/storage';
 import {useM3Colors} from '../theme/M3PaletteContext';
 import {StyleSlider} from './PlayerControlStyleEditor';

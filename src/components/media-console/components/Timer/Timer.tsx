@@ -1,5 +1,6 @@
 import React, {ReactNode} from 'react';
-import {Text} from 'react-native';
+import {} from 'react-native';
+import {I18nText as Text} from '../../../ui/I18nText';
 import {styles} from './styles';
 import {Control} from '../Control';
 

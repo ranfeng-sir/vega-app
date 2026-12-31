@@ -1,5 +1,6 @@
 import React from 'react';
-import {View, Text} from 'react-native';
+import {View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import TVTouchable from './tv/TVTouchable';
 import {useM3Colors} from '../theme/M3PaletteContext';
 

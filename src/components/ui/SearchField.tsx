@@ -14,6 +14,7 @@ import React, {forwardRef, useCallback, useEffect, useImperativeHandle, useRef, 
 import {View, TextInput, Keyboard, Pressable, BackHandler, Text as RNText, findNodeHandle, UIManager} from 'react-native';
 import {useM3Colors, useM3HostTheme} from '../../theme/M3PaletteContext';
 import {isTV} from '../../lib/tv';
+import {translate, useLanguage} from '../../lib/i18n';
 import {useTVFocusBorderColor} from '../../lib/tv/useTVFocusBorderColor';
 import {useSafeIsNavFocused, useTVNavFocusMemory} from '../../lib/tv/useTVNavFocusMemory';
 
@@ -56,6 +57,8 @@ const TVSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
     ref,
   ) => {
     const colors = useM3Colors();
+    useLanguage();
+    const localizedPlaceholder = translate(placeholder);
     const tvInputRef = useRef<TextInput>(null);
     const containerRef = useRef<View>(null);
     const [tvFocused, setTvFocused] = useState(false);
@@ -177,7 +180,7 @@ const TVSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
           }}
           accessible={true}
           accessibilityRole="button"
-          accessibilityLabel={value ? `Search query: ${value}` : placeholder}
+          accessibilityLabel={value ? `Search query: ${value}` : localizedPlaceholder}
           style={{
             width: '100%',
             flexDirection: 'row',
@@ -212,7 +215,7 @@ const TVSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
                 color: value ? colors.onSurface : colors.onSurfaceVariant,
                 fontSize: 16,
               }}>
-              {value || placeholder}
+              {value || localizedPlaceholder}
             </RNText>
           </View>
         </Pressable>
@@ -258,7 +261,7 @@ const TVSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
           onBlur={() => {
             exitEditingQuietly();
           }}
-          placeholder={placeholder}
+          placeholder={localizedPlaceholder}
           placeholderTextColor={colors.onSurfaceVariant}
           returnKeyType="search"
           autoCorrect={false}
@@ -305,6 +308,8 @@ const MobileComposeSearchField = forwardRef<ComposeSearchFieldHandle, MobileComp
     ref,
   ) => {
     const colors = useM3Colors();
+    useLanguage();
+    const localizedPlaceholder = translate(placeholder);
     const hostTheme = useM3HostTheme();
     const nativeValue = useNativeState(value);
     const fieldRef = useRef<TextFieldRef>(null);
@@ -376,7 +381,7 @@ const MobileComposeSearchField = forwardRef<ComposeSearchFieldHandle, MobileComp
           }}
           modifiers={[fillMaxWidth()]}>
           <TextField.Placeholder>
-            <Text color={colors.onSurfaceVariant}>{placeholder}</Text>
+            <Text color={colors.onSurfaceVariant}>{localizedPlaceholder}</Text>
           </TextField.Placeholder>
           <TextField.LeadingIcon>
             <RNHostView matchContents>
@@ -433,6 +438,8 @@ const MobileSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
     ref,
   ) => {
     const colors = useM3Colors();
+    useLanguage();
+    const localizedPlaceholder = translate(placeholder);
     const isNavFocused = useSafeIsNavFocused();
     const [composeReady, setComposeReady] = useState(false);
     const fieldRef = useRef<ComposeSearchFieldHandle>(null);
@@ -510,7 +517,7 @@ const MobileSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
       return (
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel={value || placeholder}
+          accessibilityLabel={value || localizedPlaceholder}
           onPress={() => {
             pendingFocusRef.current = true;
             setComposeReady(true);
@@ -537,7 +544,7 @@ const MobileSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
               fontSize: 16,
               color: value ? colors.onSurface : colors.onSurfaceVariant,
             }}>
-            {value || placeholder}
+            {value || localizedPlaceholder}
           </RNText>
           {Boolean(onClear && value.length > 0) && (
             <Pressable
@@ -573,7 +580,7 @@ const MobileSearchField = forwardRef<SearchFieldRef, SearchFieldProps>(
         onSubmit={onSubmit}
         onClear={onClear}
         onFocusChange={onFocusChange}
-        placeholder={placeholder}
+        placeholder={localizedPlaceholder}
         onHostLayoutContent={handleHostLayoutContent}
       />
     );

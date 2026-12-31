@@ -1,5 +1,6 @@
 import React, {useSyncExternalStore} from 'react';
-import {findNodeHandle, Text, View, type LayoutChangeEvent} from 'react-native';
+import {findNodeHandle,  View, type LayoutChangeEvent} from 'react-native';
+import {I18nText as Text} from '../ui/I18nText';
 import type {PlayerControlStyle} from '../../lib/player/controlStyle';
 import {liveTimeLabel, type PlaybackTimeline} from '../../lib/player/liveTimeline';
 import {activeChapterFor, type Chapter} from '../../lib/player/chapters';

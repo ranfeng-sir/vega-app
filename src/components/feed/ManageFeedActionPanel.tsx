@@ -8,6 +8,7 @@ import {useM3Colors} from '../../theme/M3PaletteContext';
 import {TVFocusable} from '../tv';
 import TVTextField from '../tv/TVTextField';
 import AppText from '../ui/Text';
+import {translate} from '../../lib/i18n';
 
 interface ManageFeedActionPanelProps {
   menuTarget?: FeedCatalog;
@@ -175,7 +176,7 @@ const ManageFeedActionPanel = ({
           nextFocusLeft={inputHandle ?? undefined}
           nextFocusRight={inputHandle ?? undefined}
           onNodeHandle={setInputHandle}
-          placeholder="Catalog name"
+          placeholder={translate("Catalog name")}
           placeholderTextColor={colors.onSurfaceVariant}
           value={renameValue}
           onChangeText={onChangeRenameValue}

@@ -26,6 +26,7 @@ import {TrackerLogo} from '../tracking/TrackerLogo';
 import {TVFocusable, TVFocusGuide} from '../tv';
 import LoadingIndicator from '../ui/LoadingIndicator';
 import AppText from '../ui/Text';
+import {translate} from '../../lib/i18n';
 
 interface ImportExternalListDialogProps {
   visible: boolean;
@@ -277,7 +278,7 @@ const ImportExternalListDialog = ({
             accessibilityLabel="Custom list name"
             value={customName}
             onChangeText={setCustomName}
-            placeholder="Display name (optional)"
+            placeholder={translate("Display name (optional)")}
             placeholderTextColor={colors.onSurfaceVariant}
             editable={!loading}
             maxLength={60}

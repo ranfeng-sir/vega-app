@@ -32,6 +32,7 @@ import EpisodeDetailsDialog from '../EpisodeDetailsDialog';
 import LocalVideoThumbnail from './LocalVideoThumbnail';
 import LocalResumeCard from './LocalResumeCard';
 import {isWatched} from '../../lib/player/upNext';
+import {translate} from '../../lib/i18n';
 
 /** Browsing actions shared by Library and Continue Watching. File deletion lives in Downloads. */
 export default function LocalEpisodeList({title}: {title: LocalTitle}) {
@@ -200,7 +201,7 @@ export default function LocalEpisodeList({title}: {title: LocalTitle}) {
           setSeason(value);
           setSelection(null);
         }}
-        placeholder="Select season"
+        placeholder={translate("Select season")}
         showFullOptionLabels
       />
       <SeasonSearchSortBar

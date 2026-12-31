@@ -22,6 +22,7 @@ import {useM3Colors} from '../../theme/M3PaletteContext';
 import {TVFocusable} from '../tv';
 import TVTextField from '../tv/TVTextField';
 import AppText from '../ui/Text';
+import {translate} from '../../lib/i18n';
 
 interface CatalogFilterControlsProps {
   service: FeedService;
@@ -228,7 +229,7 @@ const CatalogFilterControls = ({
             focusBorderColor={focusBorderColor}
             keyboardType="number-pad"
             maxLength={4}
-            placeholder="e.g. 2024"
+            placeholder={translate("e.g. 2024")}
             placeholderTextColor={colors.onSurfaceVariant}
             value={filters.year ? String(filters.year) : ''}
             onChangeText={text => {

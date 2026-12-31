@@ -1,5 +1,6 @@
 import React, {forwardRef, useEffect, useState} from 'react';
-import {ScrollView, Text, View} from 'react-native';
+import {ScrollView,  View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import {Host, Slider} from '../platform/controls';
 import {fillMaxWidth} from '../platform/controlModifiers';

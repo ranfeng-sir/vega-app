@@ -18,6 +18,7 @@ import {readableOnColor} from '../../../theme/seeds';
 import {useTVFocusBorderColor} from '../../../lib/tv/useTVFocusBorderColor';
 import {isTV} from '../../../lib/tv';
 import {isPlayStoreBuild} from '../../../lib/appBuildConfig';
+import {translate} from '../../../lib/i18n';
 
 interface AddSourceModalProps {
   visible: boolean;
@@ -275,7 +276,7 @@ export const AddSourceModal: React.FC<AddSourceModalProps> = ({
               borderWidth: isInputFocused ? 2.5 : 1,
               color: colors.onSurface,
             }}
-            placeholder="author, author@cb or repo URL"
+            placeholder={translate("author, author@cb or repo URL")}
             placeholderTextColor={colors.onSurfaceVariant}
             selectionColor={colors.primary}
             defaultValue={inputDefaultValue}
@@ -310,7 +311,7 @@ export const AddSourceModal: React.FC<AddSourceModalProps> = ({
                     borderWidth: isTokenFocused ? 2.5 : 1,
                     color: colors.onSurface,
                   }}
-                  placeholder="Access token"
+                  placeholder={translate("Access token")}
                   placeholderTextColor={colors.onSurfaceVariant}
                   selectionColor={colors.primary}
                   defaultValue={tokenDefaultValue}

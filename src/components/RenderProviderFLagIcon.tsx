@@ -1,4 +1,5 @@
-import {Text} from 'react-native';
+import {} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import {SvgUri} from 'react-native-svg';
 import {FLAGS} from '../lib/constants';
 import React from 'react';

@@ -209,6 +209,7 @@ import {scheduleDeferredRender} from '../../lib/performance/idleWork';
 import {isPlayStoreBuild} from '../../lib/appBuildConfig';
 import {searchSettings} from './settingsSearch';
 import {useFloatingTabBarInset} from '../../components/navigation/FloatingTabBarInsetContext';
+import {translate} from '../../lib/i18n';
 type Props = NativeStackScreenProps<SettingsStackParamList, 'Settings'>;
 
 const Settings = ({navigation}: Props) => {
@@ -436,7 +437,7 @@ const Settings = ({navigation}: Props) => {
                     onChangeText={setSearchQuery}
                     onSubmit={saveSearch}
                     onFocusChange={focused => setSearchFocused(focused)}
-                    placeholder="Search settings"
+                    placeholder={translate("Search settings")}
                     hasTVPreferredFocus={false}
                   />
                 </View>
@@ -475,7 +476,7 @@ const Settings = ({navigation}: Props) => {
                     Keyboard.dismiss();
                   }}
                   onFocusChange={setSearchFocused}
-                  placeholder="Search settings"
+                  placeholder={translate("Search settings")}
                 />
               </View>
             )}

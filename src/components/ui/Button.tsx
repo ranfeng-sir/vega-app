@@ -14,6 +14,7 @@ import {isTV} from '../../lib/tv';
 import {isLightHex} from '../../theme/seeds';
 import {TVFocusable} from '../tv/TVFocusable';
 import {useTVFocusBorderColor} from '../../lib/tv/useTVFocusBorderColor';
+import {translateChildren, useLanguage} from '../../lib/i18n';
 
 type ButtonVariant =
   | 'filled'
@@ -58,9 +59,11 @@ const Button = React.forwardRef<View, ButtonProps>(({
   nextFocusRight,
   onLayout,
 }: ButtonProps, ref) => {
+  useLanguage();
   const colors = useM3Colors();
   const hostTheme = useM3HostTheme();
   const tvFocusBorderColor = useTVFocusBorderColor();
+  const localizedChildren = translateChildren(children);
   // Declared before the TV early return so hook order never depends on a
   // branch (React Compiler skips components that call hooks conditionally).
   const [tvFocused, setTvFocused] = React.useState(false);
@@ -122,10 +125,10 @@ const Button = React.forwardRef<View, ButtonProps>(({
             fontSize: compact ? 13 : 15,
             fontWeight: '700',
           }}>
-          {children}
+          {localizedChildren}
         </RNText>
       ) : (
-        children
+        localizedChildren
       );
 
     if (isLightFilled) {
@@ -223,7 +226,7 @@ const Button = React.forwardRef<View, ButtonProps>(({
           <Text
             color={String(buttonColors.contentColor)}
             style={{typography: 'labelLarge', fontWeight: '700'}}>
-            {children}
+            {localizedChildren}
           </Text>
         </ButtonComponent>
       </Host>

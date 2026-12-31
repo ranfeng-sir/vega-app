@@ -6,6 +6,7 @@ import {TVFocusable} from '../../../components/tv';
 import {isTV} from '../../../lib/tv';
 import {useTVFocusBorderColor} from '../../../lib/tv/useTVFocusBorderColor';
 import {useM3Colors} from '../../../theme/M3PaletteContext';
+import {translate} from '../../../lib/i18n';
 
 interface DownloadedEpisodeControlsProps {
   searchText: string;
@@ -28,7 +29,7 @@ export const DownloadedEpisodeControls: React.FC<
             value={searchText}
             onChangeText={onSearchChange}
             onSubmit={() => {}}
-            placeholder="Find episode"
+            placeholder={translate("Find episode")}
             hasTVPreferredFocus={false}
           />
         </View>
@@ -59,7 +60,7 @@ export const DownloadedEpisodeControls: React.FC<
           </View>
           <TextInput
             accessibilityLabel="Find episode"
-            placeholder="Find episode"
+            placeholder={translate("Find episode")}
             placeholderTextColor={colors.onSurfaceVariant}
             selectionColor={colors.primary}
             returnKeyType="search"

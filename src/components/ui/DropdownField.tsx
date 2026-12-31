@@ -18,14 +18,15 @@ import {
   Pressable,
   ScrollView,
   StyleSheet,
-  Text as RNText,
+  
   View,
-  ViewStyle,
-} from 'react-native';
+  ViewStyle} from 'react-native';
+import {I18nText as RNText} from './I18nText';
 import {useM3Colors, useM3HostTheme} from '../../theme/M3PaletteContext';
 import {isTV} from '../../lib/tv';
 import {TVFocusable, TVFocusGuide} from '../tv';
 import {useTVFocusBorderColor} from '../../lib/tv/useTVFocusBorderColor';
+import {translate, useLanguage} from '../../lib/i18n';
 
 interface DropdownFieldProps<T> {
   options: readonly T[];
@@ -63,6 +64,7 @@ const TVDropdownField = <T,>({
   style,
   disabled = false,
 }: DropdownFieldProps<T>) => {
+  useLanguage();
   const colors = useM3Colors();
   const tvFocusBorder = useTVFocusBorderColor();
   const [expanded, setExpanded] = useState(false);
@@ -287,6 +289,7 @@ const MobileDropdownField = <T,>({
   style,
   disabled = false,
 }: DropdownFieldProps<T>) => {
+  useLanguage();
   const colors = useM3Colors();
   const hostTheme = useM3HostTheme();
   const [composeActive, setComposeActive] = useState(false);
@@ -297,8 +300,8 @@ const MobileDropdownField = <T,>({
     options,
     value,
     getKey,
-    getLabel,
-    placeholder,
+    option => translate(getLabel(option)),
+    translate(placeholder),
   );
 
   useEffect(() => {
@@ -502,7 +505,7 @@ const MobileDropdownField = <T,>({
                         overflow={showFullOptionLabels ? undefined : 'ellipsis'}
                         softWrap={showFullOptionLabels}
                         style={{fontWeight: selected ? '700' : '400'}}>
-                        {getLabel(option)}
+                        {translate(getLabel(option))}
                       </Text>
                     </DropdownMenuItem.Text>
                   </DropdownMenuItem>

@@ -1,6 +1,7 @@
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
-import {Image, Text, View} from 'react-native';
+import {Image,  View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import Animated, {
   Easing,
   useAnimatedStyle,

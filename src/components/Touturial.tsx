@@ -1,4 +1,5 @@
-import {View, Text, UIManager, findNodeHandle} from 'react-native';
+import {View,  UIManager, findNodeHandle} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import React from 'react';
 import {useState} from 'react';
 import useContentStore from '../lib/zustand/contentStore';

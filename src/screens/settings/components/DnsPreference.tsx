@@ -37,6 +37,7 @@ import {findNodeHandle} from 'react-native';
 import useTVNavigationStore from '../../../lib/zustand/tvNavigationStore';
 import {isTV} from '../../../lib/tv';
 import {scheduleWhenIdle} from '../../../lib/performance/idleWork';
+import {translate} from '../../../lib/i18n';
 
 /** Hairline divider separating Network setting rows and subsections. */
 const NetworkSectionDivider = ({color}: {color: string}) => (
@@ -640,7 +641,7 @@ const DnsPreference = () => {
 
         <View style={{ width: '100%', minHeight: 56 }}>
           <DropdownField
-            placeholder="DNS over HTTPS"
+            placeholder={translate("DNS over HTTPS")}
             disabled={warpEnabled}
             options={DOH_PROVIDERS}
             value={DOH_PROVIDERS.find(option => option.value === provider)}
@@ -682,7 +683,7 @@ const DnsPreference = () => {
                 autoCapitalize="none"
                 autoCorrect={false}
                 keyboardType="url"
-                placeholder="https://dns.example.com/dns-query"
+                placeholder={translate("https://dns.example.com/dns-query")}
                 placeholderTextColor={colors.onSurfaceVariant}
                 style={{
                   flex: 1,

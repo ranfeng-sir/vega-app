@@ -40,6 +40,7 @@ import {SettingsStackParamList, TabStackParamList} from '../../App';
 import DnsPreference from './components/DnsPreference';
 import GitHubStarButton from './components/GitHubStarButton';
 import {searchSettings} from './settingsSearch';
+import {translate} from '../../lib/i18n';
 
 type Props = NativeStackScreenProps<SettingsStackParamList, 'Settings'>;
 
@@ -162,7 +163,7 @@ const Settings = ({navigation}: Props) => {
                 Keyboard.dismiss();
               }}
               onFocusChange={setSearchFocused}
-              placeholder="Search settings"
+              placeholder={translate("Search settings")}
             />
           </View>
 

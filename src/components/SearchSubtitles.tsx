@@ -26,6 +26,7 @@ import {isTV} from '../lib/tv';
 import {TVFocusable} from './tv';
 import {useTVFocusBorderColor} from '../lib/tv/useTVFocusBorderColor';
 import PlayerMenuRow from './PlayerMenuRow';
+import {translate} from '../lib/i18n';
 
 const SubtitleTextField = ({
   value,
@@ -333,7 +334,7 @@ const SearchSubtitles = ({
               }}>
               <SubtitleTextField
                 accessibilityLabel="Title or IMDb ID"
-                placeholder="Title or IMDb ID"
+                placeholder={translate("Title or IMDb ID")}
                 placeholderTextColor={colors.onSurfaceVariant}
                 textColor={colors.onSurface}
                 returnKeyType="search"
@@ -352,7 +353,7 @@ const SearchSubtitles = ({
 
               <View style={{marginTop: 12, gap: 12}}>
                 <DropdownField
-                  placeholder="Subtitle language"
+                  placeholder={translate("Subtitle language")}
                   options={subLanguageIds}
                   value={subLanguageIds.find(option => option.id === subId)}
                   getKey={option => option.id}
@@ -362,7 +363,7 @@ const SearchSubtitles = ({
                 <View style={{flexDirection: 'row', gap: 12}}>
                   <SubtitleTextField
                     accessibilityLabel="Season number (optional)"
-                    placeholder="Season"
+                    placeholder={translate("Season")}
                     placeholderTextColor={colors.onSurfaceVariant}
                     textColor={colors.onSurface}
                     keyboardType="numeric"
@@ -381,7 +382,7 @@ const SearchSubtitles = ({
                   />
                   <SubtitleTextField
                     accessibilityLabel="Episode number (optional)"
-                    placeholder="Episode"
+                    placeholder={translate("Episode")}
                     placeholderTextColor={colors.onSurfaceVariant}
                     textColor={colors.onSurface}
                     keyboardType="numeric"

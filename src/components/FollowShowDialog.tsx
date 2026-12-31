@@ -15,6 +15,7 @@ import MaterialDialogSurface from './ui/MaterialDialogSurface';
 import DropdownField from './ui/DropdownField';
 import Button from './ui/Button';
 import AppText from './ui/Text';
+import {translate} from '../lib/i18n';
 
 interface SeasonOption {
   index: number;
@@ -200,7 +201,7 @@ export default function FollowShowDialog({
             Season to follow
           </AppText>
           <DropdownField
-            placeholder="Select Season"
+            placeholder={translate("Select Season")}
             options={seasonOptions}
             value={selectedOption}
             getKey={option => `${option.index}:${option.title}`}

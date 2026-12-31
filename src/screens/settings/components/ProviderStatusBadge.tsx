@@ -1,6 +1,7 @@
 import {MaterialCommunityIcons} from '@expo/vector-icons';
 import React from 'react';
-import {ActivityIndicator, Text, View} from 'react-native';
+import {ActivityIndicator,  View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import {useM3Colors} from '../../../theme/M3PaletteContext';
 import {TVFocusable} from '../../../components/tv';
 

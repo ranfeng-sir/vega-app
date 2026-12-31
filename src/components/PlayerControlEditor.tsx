@@ -1,5 +1,6 @@
 import React, {memo, useEffect, useRef, useState} from 'react';
-import {Platform, Modal, ScrollView, Text, View, findNodeHandle, useWindowDimensions} from 'react-native';
+import {Platform, Modal, ScrollView,  View, findNodeHandle, useWindowDimensions} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import {GestureHandlerRootView} from 'react-native-gesture-handler';
 import {settingsStorage} from '../lib/storage';
 import {ensureDarkSurfaceAccent} from '../theme/seeds';

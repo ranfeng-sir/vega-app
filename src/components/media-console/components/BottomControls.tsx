@@ -5,9 +5,9 @@ import {
   Pressable,
   SafeAreaView,
   StyleSheet,
-  Text,
-  GestureResponderHandlers,
-} from 'react-native';
+  
+  GestureResponderHandlers} from 'react-native';
+import {I18nText as Text} from '../../ui/I18nText';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import {NullControl} from './NullControl';
 import {Seekbar} from './Seekbar';

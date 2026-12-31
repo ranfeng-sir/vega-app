@@ -22,6 +22,7 @@ import {TVFocusable, TVFocusGuide} from '../components/tv';
 import {isTV} from '../lib/tv';
 import {isLowMemoryTV, tvScrollAnimationEnabled} from '../lib/tv/performance';
 import {useFloatingTabBarInset} from '../components/navigation/FloatingTabBarInsetContext';
+import {translate} from '../lib/i18n';
 
 
 const MAX_VISIBLE_RESULTS = 15; // Limit number of animated items to prevent excessive callbacks
@@ -355,7 +356,7 @@ const Search = () => {
               onChangeText={handleTextChange}
               onSubmit={handleSearch}
               onClear={handleClear}
-              placeholder="Search anime..."
+              placeholder={translate("Search anime...")}
               nextFocusDown={firstItemNode}
               nextFocusRight={isTV && searchText.length > 0 ? clearBtnNode : undefined}
               onNodeHandle={setSearchFieldNode}

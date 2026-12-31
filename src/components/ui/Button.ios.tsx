@@ -1,5 +1,6 @@
 import React, {type ReactNode} from 'react';
-import {Pressable, Text, View, type ColorValue, type ViewStyle} from 'react-native';
+import {Pressable,  View, type ColorValue, type ViewStyle} from 'react-native';
+import {I18nText as Text} from './I18nText';
 import {useM3Colors} from '../../theme/M3PaletteContext';
 type ButtonVariant =
   | 'filled'

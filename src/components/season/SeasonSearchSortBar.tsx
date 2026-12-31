@@ -12,6 +12,7 @@ import Text from '../ui/Text';
 import {useM3Colors} from '../../theme/M3PaletteContext';
 import {isTV} from '../../lib/tv';
 import {TVFocusable, TVFocusGuide} from '../tv';
+import {translate} from '../../lib/i18n';
 
 interface SeasonSearchSortBarProps {
   searchText: string;
@@ -116,7 +117,7 @@ export const SeasonSearchSortBar: React.FC<SeasonSearchSortBarProps> = ({
           </View>
           <TextInput
             accessibilityLabel="Find episode"
-            placeholder="Find episode"
+            placeholder={translate("Find episode")}
             placeholderTextColor={colors.onSurfaceVariant}
             selectionColor={colors.primary}
             returnKeyType="search"
@@ -221,7 +222,7 @@ export const SeasonSearchSortBar: React.FC<SeasonSearchSortBarProps> = ({
                 />
                 <TextInput
                   autoFocus
-                  placeholder="Type episode name or number..."
+                  placeholder={translate("Type episode name or number...")}
                   placeholderTextColor={colors.onSurfaceVariant}
                   selectionColor={focusBorderColor}
                   value={searchText}

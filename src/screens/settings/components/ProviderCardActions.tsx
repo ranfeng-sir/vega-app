@@ -3,10 +3,10 @@ import React, {useEffect, useRef} from 'react';
 import {
   ActivityIndicator,
   findNodeHandle,
-  Text,
+  
   UIManager,
-  View,
-} from 'react-native';
+  View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import {isTV} from '../../../lib/tv';
 import {TVFocusable, TVFocusGuide} from '../../../components/tv';
 import {useM3Colors} from '../../../theme/M3PaletteContext';

@@ -36,6 +36,7 @@ import type {Content} from '../../lib/tracking/types';
 import {libraryDestinations} from '../../lib/tracking/registry';
 import {ListSectionHeader, OnlineListSections, SaveToOnlineList, type ListSelection} from './SaveToOnlineList';
 import {ManageOnlineLists} from './ManageOnlineLists';
+import {translate} from '../../lib/i18n';
 
 interface LibraryCollectionDialogProps {
   content?: Content;
@@ -496,7 +497,7 @@ const LibraryCollectionDialog = ({
                   handleSave();
                 }
               }}
-              placeholder="Category name"
+              placeholder={translate("Category name")}
               placeholderTextColor={colors.onSurfaceVariant}
               selectionColor={colors.primary}
               autoFocus={isTV ? editingName : !editing}

@@ -10,6 +10,7 @@ import {settingsStorage} from '../../../lib/storage';
 import {useM3Colors} from '../../../theme/M3PaletteContext';
 import {TVFocusable} from '../../../components/tv';
 import {isTV} from '../../../lib/tv';
+import {translate} from '../../../lib/i18n';
 
 const TmdbApiKeyPreference = ({draft}: {draft?: {
   inputKey: string;
@@ -97,7 +98,7 @@ const TmdbApiKeyPreference = ({draft}: {draft?: {
             onBlur={handleBlur}
             onChangeText={setInputKey}
             onSubmitEditing={() => saveKey()}
-            placeholder="Enter TMDB API v3 key"
+            placeholder={translate("Enter TMDB API v3 key")}
             placeholderTextColor={colors.onSurfaceVariant}
             returnKeyType="done"
             secureTextEntry={!showKey}

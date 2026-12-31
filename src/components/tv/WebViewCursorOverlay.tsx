@@ -6,11 +6,11 @@ import {
   DeviceEventEmitter,
   NativeModules,
   StyleSheet,
-  Text,
+  
   UIManager,
   View,
-  findNodeHandle,
-} from 'react-native';
+  findNodeHandle} from 'react-native';
+import {I18nText as Text} from '../ui/I18nText';
 import {isTV} from '../../lib/tv/constants';
 import {TV_NATIVE_EASE_OUT} from '../../lib/tv/useTVFocusAnimation';
 import {useTVFocusBorderColor} from '../../lib/tv/useTVFocusBorderColor';

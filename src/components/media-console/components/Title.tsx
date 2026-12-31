@@ -1,5 +1,6 @@
 import React from 'react';
-import {StyleSheet, Text, View} from 'react-native';
+import {StyleSheet,  View} from 'react-native';
+import {I18nText as Text} from '../../ui/I18nText';
 import {controlForegroundColor} from '../../../lib/player/controlStyle';
 import {styles} from './styles';
 

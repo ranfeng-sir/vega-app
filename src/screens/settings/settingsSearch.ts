@@ -1,3 +1,4 @@
+import {translate} from '../../lib/i18n';
 import type {SettingsStackParamList} from '../../App';
 
 type SearchEntry = {
@@ -227,7 +228,7 @@ export function searchSettings(
     })
     .filter(entry => {
 
-      const searchable = `${entry.label} ${entry.keywords ?? ''}`.toLowerCase();
+      const searchable = `${entry.label} ${translate(entry.label)} ${entry.page} ${translate(entry.page)} ${entry.keywords ?? ''}`.toLowerCase();
       return terms.every(term => searchable.includes(term));
     });
 }

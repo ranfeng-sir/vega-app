@@ -2,6 +2,7 @@ import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import React, {forwardRef, useImperativeHandle, useRef} from 'react';
 import {TextInput, View, Pressable, findNodeHandle} from 'react-native';
 import {useM3Colors} from '../../theme/M3PaletteContext';
+import {translate, useLanguage} from '../../lib/i18n';
 interface SearchFieldProps {
   value: string;
   onChangeText: (value: string) => void;
@@ -28,7 +29,9 @@ export default forwardRef<SearchFieldRef, SearchFieldProps>(function SearchField
   ref,
 ) {
   const input = useRef<TextInput>(null);
+  useLanguage();
   const c = useM3Colors();
+  const localizedPlaceholder = translate(placeholder);
   useImperativeHandle(ref, () => ({
     focus: () => input.current?.focus(),
     blur: () => input.current?.blur(),
@@ -52,14 +55,14 @@ export default forwardRef<SearchFieldRef, SearchFieldProps>(function SearchField
       />
       <TextInput
         ref={input}
-        accessibilityLabel={placeholder}
+        accessibilityLabel={localizedPlaceholder}
         value={value}
         onChangeText={onChangeText}
         onLayout={() => onNodeHandle?.(findNodeHandle(input.current))}
         onSubmitEditing={() => onSubmit(value)}
         onFocus={() => onFocusChange?.(true)}
         onBlur={() => onFocusChange?.(false)}
-        placeholder={placeholder}
+        placeholder={localizedPlaceholder}
         placeholderTextColor={c.onSurfaceVariant}
         returnKeyType="search"
         autoCorrect={false}

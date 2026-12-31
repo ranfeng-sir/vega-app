@@ -21,6 +21,7 @@ import {formatNavigationTabsSummary} from '../../lib/navigation/navigationTabs';
 import {isTV} from '../../lib/tv';
 import useFeedStore from '../../lib/zustand/feedStore';
 import useNavigationPreferencesStore from '../../lib/zustand/navigationPreferencesStore';
+import {LANGUAGE_OPTIONS, translate, useI18n} from '../../lib/i18n';
 
 type Props = NativeStackScreenProps<SettingsStackParamList, 'Appearance'>;
 
@@ -40,6 +41,18 @@ const Appearance = ({navigation}: Props) => {
   const {topInset, onScroll: handleTopBlurScroll, blurElement} = useSettingsTopBlur();
   const [showBottomBarStyles, setShowBottomBarStyles] = useState(false);
   const [showNavigationTabs, setShowNavigationTabs] = useState(false);
+  const [showLanguage, setShowLanguage] = useState(false);
+  const {
+    preference: languagePreference,
+    language,
+    setPreference: setLanguagePreference,
+  } = useI18n();
+  const languageSummary =
+    languagePreference === 'system'
+      ? `${language === 'zh' ? '简体中文' : 'English'} · ${translate('System default')}`
+      : languagePreference === 'zh'
+        ? '简体中文'
+        : 'English';
   const showTabBarLabels = useNavigationPreferencesStore(
     state => state.showTabBarLabels,
   );
@@ -135,6 +148,15 @@ const Appearance = ({navigation}: Props) => {
           </AppText>
         </View>
         <AppearancePreference />
+        <SettingsSection title="Language">
+          <SettingsRow
+            title="Language"
+            description={languageSummary}
+            icon="translate"
+            onPress={() => setShowLanguage(true)}
+            divider={false}
+          />
+        </SettingsSection>
         <SettingsSection title="Navigation">
           {!isTV && (
             <SettingsRow
@@ -199,6 +221,18 @@ const Appearance = ({navigation}: Props) => {
         </SettingsSection>
       </SettingsSearchScrollView>
       {blurElement}
+      {showLanguage && (
+        <SettingsChoiceDialog
+          title="Language"
+          choices={LANGUAGE_OPTIONS}
+          selected={languagePreference}
+          onSelect={preference => {
+            setLanguagePreference(preference);
+            setShowLanguage(false);
+          }}
+          onDismiss={() => setShowLanguage(false)}
+        />
+      )}
       {showBottomBarStyles && (
         <SettingsChoiceDialog
           title="Bottom bar style"

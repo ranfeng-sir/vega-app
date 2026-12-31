@@ -1,8 +1,10 @@
 import {MaterialCommunityIcons} from '@expo/vector-icons';
 import React from 'react';
-import {ActivityIndicator, Modal, ScrollView, Text as ReactNativeText, View} from 'react-native';
+import {ActivityIndicator, Modal, ScrollView,  View} from 'react-native';
+import {I18nText as ReactNativeText} from './ui/I18nText';
 import Markdown, {MarkdownIt} from 'react-native-markdown-display';
 import {useM3Colors} from '../theme/M3PaletteContext';
+import {translate, useLanguage} from '../lib/i18n';
 import {TVFocusable, TVFocusGuide} from './tv/TVFocusable';
 
 const FocusTrapContainer = TVFocusGuide ?? View;
@@ -64,8 +66,11 @@ const AppDialogModal = ({
   dismissible = true,
   onDismiss,
 }: AppDialogProps) => {
+  useLanguage();
   const appearance = variantStyles[variant];
   const colors = useM3Colors();
+  const titleText = translate(title);
+  const messageText = translate(message);
   const iconColor = colors[appearance.colorRole];
   const confirmAction = actions[actions.length - 1];
   const secondaryActions = actions.slice(0, -1);
@@ -97,7 +102,7 @@ const AppDialogModal = ({
   const dismissCheckbox = dismissOption ? (
     <TVFocusable
       onPress={() => setCheckedOption(checked ? undefined : dismissOption)}
-      accessibilityLabel={dismissOption.label}
+      accessibilityLabel={translate(dismissOption.label)}
       accessibilityRole="checkbox"
       accessibilityState={{checked}}
       registerScreenFocus={false}
@@ -108,7 +113,7 @@ const AppDialogModal = ({
         color={checked ? colors.primary : colors.onSurfaceVariant}
       />
       <ReactNativeText style={{color: colors.onSurface, flexShrink: 1}}>
-        {dismissOption.label}
+        {translate(dismissOption.label)}
       </ReactNativeText>
     </TVFocusable>
   ) : null;
@@ -185,7 +190,7 @@ const AppDialogModal = ({
                 fontWeight: '700',
                 marginLeft: 10,
               }}>
-              {title}
+              {titleText}
             </ReactNativeText>
           </View>
 
@@ -199,7 +204,7 @@ const AppDialogModal = ({
                     paragraph: {marginBottom: 8},
                     link: {color: colors.primary, textDecorationLine: 'underline'},
                   }}>
-                  {message}
+                  {messageText}
                 </Markdown>
               </View>
             ) : (
@@ -210,7 +215,7 @@ const AppDialogModal = ({
                   fontSize: 15,
                   lineHeight: 22,
                 }}>
-                {message}
+                {messageText}
               </ReactNativeText>
             )}
             {progressBar}
@@ -233,7 +238,7 @@ const AppDialogModal = ({
                 disabled={dismissAction.disabled}
                 borderRadius={12}
                 accessibilityRole="button"
-                accessibilityLabel={dismissAction.label}
+                accessibilityLabel={translate(dismissAction.label)}
                 style={{
                   backgroundColor: colors.surfaceContainerHighest,
                   borderRadius: 12,
@@ -246,7 +251,7 @@ const AppDialogModal = ({
                     fontSize: 15,
                     fontWeight: '700',
                   }}>
-                  {dismissAction.label}
+                  {translate(dismissAction.label)}
                 </ReactNativeText>
               </TVFocusable>
             ))}
@@ -259,7 +264,7 @@ const AppDialogModal = ({
                 disabled={confirmAction.disabled}
                 borderRadius={12}
                 accessibilityRole="button"
-                accessibilityLabel={confirmAction.label}
+                accessibilityLabel={translate(confirmAction.label)}
                 style={{
                   backgroundColor:
                     confirmAction.variant === 'destructive'
@@ -278,7 +283,7 @@ const AppDialogModal = ({
                     fontSize: 15,
                     fontWeight: '700',
                   }}>
-                  {confirmAction.label}
+                  {translate(confirmAction.label)}
                 </ReactNativeText>
               </TVFocusable>
             ) : null}

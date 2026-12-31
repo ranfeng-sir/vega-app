@@ -3,10 +3,10 @@ import {
   ImageBackground,
   LayoutChangeEvent,
   Pressable,
-  Text,
+  
   TouchableOpacity,
-  View,
-} from 'react-native';
+  View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import GoogleCast, {
   CastButton,

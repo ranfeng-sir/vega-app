@@ -1,6 +1,7 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import React, {useEffect, useState} from 'react';
-import {Clipboard, Platform, Pressable, StyleSheet, Text, View} from 'react-native';
+import {Clipboard, Platform, Pressable, StyleSheet,  View} from 'react-native';
+import {I18nText as Text} from '../ui/I18nText';
 import {Toast} from '../../platform/feedback';
 import {TVFocusable} from '../tv';
 import type {PlaybackErrorDetails} from '../../lib/player/playbackErrorRetry';

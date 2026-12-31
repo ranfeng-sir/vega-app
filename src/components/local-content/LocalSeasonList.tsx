@@ -24,6 +24,7 @@ import {deleteLocalEpisodes} from '../../lib/localContent/delete';
 import {showAppDialog} from '../../lib/zustand/appDialogStore';
 import MaterialDialogSurface from '../ui/MaterialDialogSurface';
 import LocalResumeCard from './LocalResumeCard';
+import {translate} from '../../lib/i18n';
 
 export default function LocalSeasonList({
   title,
@@ -208,7 +209,7 @@ export default function LocalSeasonList({
         getKey={s => s}
         getLabel={s => s}
         onChange={setSeason}
-        placeholder="Select season"
+        placeholder={translate("Select season")}
       />
       {!setOverlay && selectionMenu}
       <FlatList

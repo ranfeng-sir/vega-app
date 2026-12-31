@@ -1,5 +1,6 @@
 import React from 'react';
-import {Text, View} from 'react-native';
+import { View} from 'react-native';
+import {I18nText as Text} from '../../../ui/I18nText';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import {styles} from './styles';
 

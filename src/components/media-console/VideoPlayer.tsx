@@ -14,7 +14,8 @@ import React, {
   useRef,
   useMemo,
 } from 'react';
-import {DeviceEventEmitter, Image, NativeModules, Platform, StyleSheet, Text, View} from 'react-native';
+import {DeviceEventEmitter, Image, NativeModules, Platform, StyleSheet,  View} from 'react-native';
+import {I18nText as Text} from '../ui/I18nText';
 import {Toast} from '../../platform/feedback';
 import {settingsStorage} from '../../lib/storage';
 import {useFocusEffect} from '@react-navigation/native';

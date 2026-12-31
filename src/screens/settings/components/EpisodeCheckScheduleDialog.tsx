@@ -14,6 +14,7 @@ import {
   type EpisodeCheckSchedule,
 } from '../../../lib/episodeCheckSchedule';
 import {useM3Colors, useM3HostTheme} from '../../../theme/M3PaletteContext';
+import {translate} from '../../../lib/i18n';
 
 const defaultSchedule: EpisodeCheckSchedule = {
   days: EPISODE_CHECK_DAYS.map(day => day.value),
@@ -60,12 +61,12 @@ export default function EpisodeCheckScheduleDialog({initialSchedule, onSave, onD
           <View style={{flex: 1}}>
             <AppText role="labelMedium" style={{color: colors.onSurfaceVariant}}>Hour</AppText>
             <DropdownField options={hours} value={hours[schedule.hour]} getKey={valueLabel} getLabel={valueLabel}
-              placeholder="Hour" onChange={hour => setSchedule(current => ({...current, hour: Number(hour)}))} />
+              placeholder={translate("Hour")} onChange={hour => setSchedule(current => ({...current, hour: Number(hour)}))} />
           </View>
           <View style={{flex: 1}}>
             <AppText role="labelMedium" style={{color: colors.onSurfaceVariant}}>Minute</AppText>
             <DropdownField options={minutes} value={minutes[schedule.minute]} getKey={valueLabel} getLabel={valueLabel}
-              placeholder="Minute" onChange={minute => setSchedule(current => ({...current, minute: Number(minute)}))} />
+              placeholder={translate("Minute")} onChange={minute => setSchedule(current => ({...current, minute: Number(minute)}))} />
           </View>
         </View>
       ) : (

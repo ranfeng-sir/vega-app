@@ -3,13 +3,13 @@ import React, {useCallback} from 'react';
 import {
   ScrollView,
   StyleSheet,
-  Text,
+  
   TouchableOpacity,
   View,
   StyleProp,
   ViewStyle,
-  findNodeHandle,
-} from 'react-native';
+  findNodeHandle} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import {isTV} from '../lib/tv/constants';

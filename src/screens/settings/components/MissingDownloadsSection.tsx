@@ -1,7 +1,8 @@
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import React, {useState} from 'react';
 import {reconcileCompletedDownloadOutputs} from '../../../lib/downloadReconciliation';
-import {Text, View} from 'react-native';
+import { View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import {formatP2pText} from '../../../lib/torrentStream';
 import {TVFocusable} from '../../../components/tv';
 import {useTVFocusBorderColor} from '../../../lib/tv/useTVFocusBorderColor';

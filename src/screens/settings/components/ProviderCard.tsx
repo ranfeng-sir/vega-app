@@ -3,9 +3,9 @@ import React, {useState} from 'react';
 import {
   ActivityIndicator,
   Image,
-  Text,
-  View,
-} from 'react-native';
+  
+  View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import {TVFocusable} from '../../../components/tv';
 import ProviderAdultBadge from '../../../components/ProviderAdultBadge';
 import ProviderCatalogBadge from '../../../components/ProviderCatalogBadge';

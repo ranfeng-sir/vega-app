@@ -1,5 +1,6 @@
 import React, {useEffect, useMemo, useRef, useState} from 'react';
-import {FlatList, StyleSheet, Text, View} from 'react-native';
+import {FlatList, StyleSheet,  View} from 'react-native';
+import {I18nText as Text} from '../../components/ui/I18nText';
 import {CollectionPanel, PanelButton} from '../../components/CollectionPanel';
 import {DownloadedMediaGroup} from '../../lib/downloadLibrary';
 import {isWatched} from '../../lib/player/upNext';

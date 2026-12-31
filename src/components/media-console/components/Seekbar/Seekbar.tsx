@@ -14,9 +14,8 @@ import {
   Image,
   Platform,
   Pressable,
-  StyleSheet,
-  Text,
-} from 'react-native';
+  StyleSheet} from 'react-native';
+import {I18nText as Text} from '../../../ui/I18nText';
 import {styles} from './styles';
 import {controlForegroundColor} from '../../../../lib/player/controlStyle';
 import {formatTime} from '../../utils';

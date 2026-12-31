@@ -1,5 +1,6 @@
 import React from 'react';
-import {Text} from 'react-native';
+import {} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import {TVFocusable} from './tv';
 

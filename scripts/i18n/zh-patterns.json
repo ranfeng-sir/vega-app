@@ -1,0 +1,1342 @@
+[
+  [
+    "Next episode in {0}s",
+    "下一集将在 {0} 秒后开始"
+  ],
+  [
+    "Seek backward {0} seconds",
+    "快退 {0} 秒"
+  ],
+  [
+    "Seek forward {0} seconds",
+    "快进 {0} 秒"
+  ],
+  [
+    "Are you sure you want to remove {0} {1} from your continue watching history?",
+    "确定要将 {0} {1} 从继续观看历史中移除吗？"
+  ],
+  [
+    "Download {0}{1}",
+    "下载 {0}{1}"
+  ],
+  [
+    "Copy link for {0}",
+    "复制 {0} 的链接"
+  ],
+  [
+    "Delete downloaded subtitle {0}",
+    "删除已下载的字幕 {0}"
+  ],
+  [
+    "Download subtitle {0}",
+    "下载字幕 {0}"
+  ],
+  [
+    "Copy subtitle link for {0}",
+    "复制 {0} 的字幕链接"
+  ],
+  [
+    "Open subtitle externally: {0}",
+    "使用外部应用打开字幕：{0}"
+  ],
+  [
+    "{0} download sources",
+    "{0} 个下载源"
+  ],
+  [
+    "Download {0} percent complete. Tap to cancel.",
+    "下载已完成 {0}%。点按可取消。"
+  ],
+  [
+    "Choose the folder where Vega should save downloaded movies and episodes. {0}. Android will open its folder picker after you continue.",
+    "选择 Vega 保存已下载影片和剧集的文件夹。{0}。继续后 Android 将打开文件夹选择器。"
+  ],
+  [
+    "{0}m left",
+    "剩余 {0} 分钟"
+  ],
+  [
+    "{0}h {1}m left",
+    "剩余 {0} 小时 {1} 分钟"
+  ],
+  [
+    "{0}h left",
+    "剩余 {0} 小时"
+  ],
+  [
+    "Episodes {0}",
+    "剧集 {0}"
+  ],
+  [
+    "Show full description for {0}",
+    "显示 {0} 的完整简介"
+  ],
+  [
+    "Trakt {0}",
+    "Trakt {0}"
+  ],
+  [
+    "{0} titles · @{1}",
+    "{0} 部影片 · @{1}"
+  ],
+  [
+    "Connect {0}",
+    "连接 {0}"
+  ],
+  [
+    "Add a public {0} list or user profile",
+    "添加公开的 {0} 列表或用户主页"
+  ],
+  [
+    "Import {0} list",
+    "导入 {0} 列表"
+  ],
+  [
+    "Open {0}",
+    "打开 {0}"
+  ],
+  [
+    "Retry {0}",
+    "重试 {0}"
+  ],
+  [
+    "Refresh {0}",
+    "刷新 {0}"
+  ],
+  [
+    "Reorder {0}",
+    "重新排序 {0}"
+  ],
+  [
+    "Move {0} up",
+    "上移 {0}"
+  ],
+  [
+    "Move {0} down",
+    "下移 {0}"
+  ],
+  [
+    "{0} actions",
+    "{0} 个操作"
+  ],
+  [
+    "Season {0}",
+    "第 {0} 季"
+  ],
+  [
+    "Updated {0}",
+    "更新于 {0}"
+  ],
+  [
+    "Following {0}",
+    "正在关注 {0}"
+  ],
+  [
+    "Unfollowed {0}",
+    "已取消关注 {0}"
+  ],
+  [
+    "Search in {0}",
+    "在 {0} 中搜索"
+  ],
+  [
+    "Search in {0}...",
+    "在 {0} 中搜索..."
+  ],
+  [
+    "Remove {0} {1} from {2} on Trakt (@{3})?",
+    "要从 Trakt (@{3}) 上的 {2} 中移除 {0} {1} 吗？"
+  ],
+  [
+    "No matches for \"{0}\"",
+    "没有与「{0}」匹配的结果"
+  ],
+  [
+    "{0} is empty",
+    "{0} 为空"
+  ],
+  [
+    "{0}, {1} titles",
+    "{0}，{1} 部影片"
+  ],
+  [
+    "Open on {0}",
+    "在 {0} 上打开"
+  ],
+  [
+    "{0} local {1}",
+    "{0} 本地 {1}"
+  ],
+  [
+    "Linked to {0}",
+    "已关联到 {0}"
+  ],
+  [
+    "Works · {0} stream{1}",
+    "可用 · {0} 个播放源{1}"
+  ],
+  [
+    "Select {0}",
+    "选择 {0}"
+  ],
+  [
+    "Test {0}",
+    "测试 {0}"
+  ],
+  [
+    "Titles stay in your library. Titles only in this category move to {0}.",
+    "影片会保留在媒体库中。仅属于此分类的影片将移至 {0}。"
+  ],
+  [
+    "Category name: {0}. Select to edit",
+    "分类名称：{0}。点按可编辑"
+  ],
+  [
+    "Icon {0}",
+    "图标 {0}"
+  ],
+  [
+    "Color {0}",
+    "颜色 {0}"
+  ],
+  [
+    "Remove {0}",
+    "移除 {0}"
+  ],
+  [
+    "Delete {0} videos?",
+    "删除 {0} 个视频？"
+  ],
+  [
+    "Delete {0}",
+    "删除 {0}"
+  ],
+  [
+    "{0} nits",
+    "{0} 尼特"
+  ],
+  [
+    "{0} {1} seconds",
+    "{0} {1} 秒"
+  ],
+  [
+    "Choose {0}",
+    "选择 {0}"
+  ],
+  [
+    "Chapters ({0})",
+    "章节（{0}）"
+  ],
+  [
+    "Copy {0}",
+    "复制 {0}"
+  ],
+  [
+    "Move {0}",
+    "移动 {0}"
+  ],
+  [
+    "Top bar is full ({0} controls maximum)",
+    "顶栏已满（最多 {0} 个控件）"
+  ],
+  [
+    "{0} controls",
+    "{0} 个控件"
+  ],
+  [
+    "Reset {0}",
+    "重置 {0}"
+  ],
+  [
+    "{0} min left",
+    "剩余 {0} 分钟"
+  ],
+  [
+    "{0} Mbps",
+    "{0} Mbps"
+  ],
+  [
+    "{0} kbps",
+    "{0} kbps"
+  ],
+  [
+    "Adaptive bitrate · {0}",
+    "自适应码率 · {0}"
+  ],
+  [
+    "Forget {0}",
+    "忘记 {0}"
+  ],
+  [
+    "Remove the saved pairing for {0}? You will need to pair again. Current playback will continue.",
+    "移除已保存的 {0} 配对信息？你需要重新配对。当前播放将继续。"
+  ],
+  [
+    "Back {0} seconds",
+    "快退 {0} 秒"
+  ],
+  [
+    "Forward {0} seconds",
+    "快进 {0} 秒"
+  ],
+  [
+    "No {0} to copy",
+    "没有可复制的 {0}"
+  ],
+  [
+    "{0}{1} copied",
+    "{0}{1} 已复制"
+  ],
+  [
+    "Track {0}",
+    "追踪 {0}"
+  ],
+  [
+    "Subtitle {0}",
+    "字幕 {0}"
+  ],
+  [
+    "{0} · Saved",
+    "{0} · 已保存"
+  ],
+  [
+    "Episode {0}",
+    "第 {0} 集"
+  ],
+  [
+    "Skip {0}",
+    "跳过 {0}"
+  ],
+  [
+    "Paused on {0}",
+    "已在 {0} 上暂停"
+  ],
+  [
+    "Playing on {0}",
+    "正在 {0} 上播放"
+  ],
+  [
+    "Remove subtitle {0}",
+    "移除字幕 {0}"
+  ],
+  [
+    "Search {0} from history",
+    "从历史记录中搜索 {0}"
+  ],
+  [
+    "Remove {0} from recent searches",
+    "从最近搜索中移除 {0}"
+  ],
+  [
+    "Search suggestion: {0}",
+    "搜索建议：{0}"
+  ],
+  [
+    "Edit search with {0}",
+    "使用 {0} 编辑搜索"
+  ],
+  [
+    "Subtitle search failed ({0})",
+    "字幕搜索失败（{0}）"
+  ],
+  [
+    "Format {0}",
+    "格式 {0}"
+  ],
+  [
+    "Queued {0} download{1}{2}",
+    "已加入队列：{0} 个下载{1}{2}"
+  ],
+  [
+    "Play {0}",
+    "播放 {0}"
+  ],
+  [
+    "Episode details for {0}",
+    "{0} 的单集详情"
+  ],
+  [
+    "Server {0}",
+    "服务器 {0}"
+  ],
+  [
+    "Found {0} servers",
+    "找到 {0} 台服务器"
+  ],
+  [
+    "Stream {0}",
+    "播放源 {0}"
+  ],
+  [
+    "Show {0} tab",
+    "显示 {0} 标签页"
+  ],
+  [
+    "Hide {0} tab",
+    "隐藏 {0} 标签页"
+  ],
+  [
+    "Filter {0}",
+    "筛选 {0}"
+  ],
+  [
+    "See all {0}",
+    "查看全部 {0}"
+  ],
+  [
+    "Enter your {0} app client ID and secret to connect.",
+    "输入你的 {0} 应用客户端 ID 和密钥以连接。"
+  ],
+  [
+    "Enter your {0} app client ID to connect (leave secret blank for public PKCE apps).",
+    "输入你的 {0} 应用客户端 ID 以连接（公开 PKCE 应用请将密钥留空）。"
+  ],
+  [
+    "Open {0} apps page",
+    "打开 {0} 应用页面"
+  ],
+  [
+    "Remove {0} from {1}?",
+    "要从 {1} 中移除 {0} 吗？"
+  ],
+  [
+    "Delete all watch history for {0}?",
+    "删除 {0} 的全部观看历史？"
+  ],
+  [
+    "This deletes the entry, progress, and rating from your {0} list and clears pending updates. This cannot be undone.",
+    "这将从你的 {0} 列表中删除该条目、进度和评分，并清除待处理的更新。此操作无法撤销。"
+  ],
+  [
+    "This removes every play of {0} from {1} and clears pending updates. This cannot be undone.",
+    "这将从 {1} 中移除 {0} 的所有播放记录，并清除待处理的更新。此操作无法撤销。"
+  ],
+  [
+    "Delete from {0}",
+    "从 {0} 删除"
+  ],
+  [
+    "Delete {0} history",
+    "删除 {0} 历史记录"
+  ],
+  [
+    "Delete this entry, progress, and rating from your {0} account.",
+    "从你的 {0} 账户中删除此条目、进度和评分。"
+  ],
+  [
+    "Remove all watched plays of this title from {0}.",
+    "从 {0} 中移除此影片的所有观看记录。"
+  ],
+  [
+    "Remove from {0}…",
+    "从 {0} 移除…"
+  ],
+  [
+    "Delete {0} history…",
+    "删除 {0} 历史记录…"
+  ],
+  [
+    "Mark {0} unwatched episodes through S{1}E{2} as watched on {3}?",
+    "要将 {0} 截至 S{1}E{2} 的未观看单集在 {3} 上标记为已观看吗？"
+  ],
+  [
+    "Search query: {0}",
+    "搜索关键词：{0}"
+  ],
+  [
+    "Decrease {0}",
+    "减少 {0}"
+  ],
+  [
+    "Increase {0}",
+    "增加 {0}"
+  ],
+  [
+    "Paused · {0}",
+    "已暂停 · {0}"
+  ],
+  [
+    "Download failed with HTTP {0}",
+    "下载失败，HTTP {0}"
+  ],
+  [
+    "Unable to resume this download. The server may not support byte ranges. {0}",
+    "无法继续此下载。服务器可能不支持字节范围请求。{0}"
+  ],
+  [
+    "Unable to pause this download. {0}",
+    "无法暂停此下载。{0}"
+  ],
+  [
+    "Unexpected HTTP {0} for byte range",
+    "字节范围请求返回意外的 HTTP {0}"
+  ],
+  [
+    "{0}s left",
+    "剩余 {0} 秒"
+  ],
+  [
+    "{0}m {1}s left",
+    "剩余 {0} 分 {1} 秒"
+  ],
+  [
+    "Waiting for network - {0}",
+    "正在等待网络 - {0}"
+  ],
+  [
+    "Paused - {0}",
+    "已暂停 - {0}"
+  ],
+  [
+    "Download {0} is not registered",
+    "下载 {0} 未注册"
+  ],
+  [
+    "Foreground service unavailable for download {0}:",
+    "下载 {0} 的前台服务不可用："
+  ],
+  [
+    "Unable to {0} this download. Partial download data was deleted. {1}",
+    "无法{0}此下载。已删除部分下载数据。{1}"
+  ],
+  [
+    "{0} (Downloading)",
+    "{0}（下载中）"
+  ],
+  [
+    "Unable to refresh the link of download {0}:",
+    "无法刷新下载 {0} 的链接："
+  ],
+  [
+    "Copied {0} link{1}",
+    "已复制 {0} 链接{1}"
+  ],
+  [
+    "AniList request failed ({0}).",
+    "AniList 请求失败（{0}）。"
+  ],
+  [
+    "MyAnimeList request failed ({0}).",
+    "MyAnimeList 请求失败（{0}）。"
+  ],
+  [
+    "Install {0} in Extensions to load this catalog.",
+    "请在扩展中安装 {0} 以加载此目录。"
+  ],
+  [
+    "{0} is disabled in Extensions.",
+    "{0} 已在扩展中禁用。"
+  ],
+  [
+    "Anime · Ep {0} · {1}",
+    "动画 · 第 {0} 集 · {1}"
+  ],
+  [
+    "TMDB request failed ({0}).",
+    "TMDB 请求失败（{0}）。"
+  ],
+  [
+    "TMDB List #{0}",
+    "TMDB 列表 #{0}"
+  ],
+  [
+    "TVmaze request failed ({0}).",
+    "TVmaze 请求失败（{0}）。"
+  ],
+  [
+    "Segment download failed with HTTP status {0}",
+    "分片下载失败，HTTP 状态码 {0}"
+  ],
+  [
+    "Encrypted HLS ({0}) cannot be downloaded",
+    "无法下载加密的 HLS（{0}）"
+  ],
+  [
+    "Failed to download segment {0}:",
+    "下载分片 {0} 失败："
+  ],
+  [
+    "Failed to download {0}",
+    "下载 {0} 失败"
+  ],
+  [
+    "{0} (Downloaded)",
+    "{0}（已下载）"
+  ],
+  [
+    "Season {0} ({1})",
+    "第 {0} 季（{1}）"
+  ],
+  [
+    "{0} wins",
+    "{0} 次获奖"
+  ],
+  [
+    "{0} nominations",
+    "{0} 项提名"
+  ],
+  [
+    "List \"{0}\" was not found for @{1}.",
+    "未找到 @{1} 的列表「{0}」。"
+  ],
+  [
+    "Trakt · @{0}",
+    "Trakt · @{0}"
+  ],
+  [
+    "Trakt List #{0}",
+    "Trakt 列表 #{0}"
+  ],
+  [
+    "{0} (Trakt)",
+    "{0}（Trakt）"
+  ],
+  [
+    "MyAnimeList · @{0}",
+    "MyAnimeList · @{0}"
+  ],
+  [
+    "AniList · @{0}",
+    "AniList · @{0}"
+  ],
+  [
+    "{0} (AniList)",
+    "{0}（AniList）"
+  ],
+  [
+    "Enter a valid {0} username or list URL.",
+    "请输入有效的 {0} 用户名或列表 URL。"
+  ],
+  [
+    "Could not delete {0} video file(s). Check folder access and try again. Files that could not be deleted remain listed.",
+    "无法删除 {0} 个视频文件。请检查文件夹访问权限后重试。未能删除的文件仍会保留在列表中。"
+  ],
+  [
+    "{0}… ({1} chars)",
+    "{0}…（{1} 个字符）"
+  ],
+  [
+    "Found saved data from your previous Vega installation ({0}). Merge it into this app? Existing settings, providers, and library items here will be kept.",
+    "发现你之前安装的 Vega 保存的数据（{0}）。要将其合并到此应用吗？此处现有的设置、内容源和媒体库项目将会保留。"
+  ],
+  [
+    "Found saved data from your previous Vega installation ({0}). Import it into this app?",
+    "发现你之前安装的 Vega 保存的数据（{0}）。要将其导入此应用吗？"
+  ],
+  [
+    "Error {0} (Media3 {1})",
+    "错误 {0}（Media3 {1}）"
+  ],
+  [
+    "Error {0}",
+    "错误 {0}"
+  ],
+  [
+    "DV Profile {0}",
+    "DV 配置 {0}"
+  ],
+  [
+    "Profile {0}",
+    "配置 {0}"
+  ],
+  [
+    "Vega {0} · iOS",
+    "Vega {0} · iOS"
+  ],
+  [
+    "{0} minutes",
+    "{0} 分钟"
+  ],
+  [
+    "Error fetching baseUrl: {0}",
+    "获取 baseUrl 时出错：{0}"
+  ],
+  [
+    "{0} {1} Subtitle ",
+    "{0} {1} 字幕 "
+  ],
+  [
+    "{0} (Embedded)",
+    "{0}（内嵌）"
+  ],
+  [
+    "Variant {0}",
+    "变体 {0}"
+  ],
+  [
+    "Unable to prepare selected subtitles (HTTP {0})",
+    "无法准备所选字幕（HTTP {0}）"
+  ],
+  [
+    "Couldn't deliver the video: {0}",
+    "无法传送视频：{0}"
+  ],
+  [
+    "The TV couldn't play this {0}. Try another server.",
+    "电视无法播放此 {0}。请尝试其他服务器。"
+  ],
+  [
+    "Casting to {0}",
+    "正在投屏到 {0}"
+  ],
+  [
+    "Streaming to {0}",
+    "正在串流到 {0}"
+  ],
+  [
+    "Phone media request failed (HTTP {0})",
+    "手机媒体请求失败（HTTP {0}）"
+  ],
+  [
+    "Provider {0} is not installed",
+    "内容源 {0} 未安装"
+  ],
+  [
+    "Local provider files for {0} v{1} were not found. Re-import the JSON file.",
+    "未找到 {0} v{1} 的本地内容源文件。请重新导入 JSON 文件。"
+  ],
+  [
+    "Failed to download {0}.js for {1}:",
+    "下载 {1} 的 {0}.js 失败："
+  ],
+  [
+    "Optional file {0}.js not found for {1}",
+    "未找到 {1} 的可选文件 {0}.js"
+  ],
+  [
+    "Missing required files: {0}",
+    "缺少必需文件：{0}"
+  ],
+  [
+    "Failed to download modules for {0}:",
+    "下载 {0} 的模块失败："
+  ],
+  [
+    "Downloading test module: {0}",
+    "正在下载测试模块：{0}"
+  ],
+  [
+    "No data received for {0}",
+    "未收到 {0} 的数据"
+  ],
+  [
+    "Failed to download test module for {0}:",
+    "下载 {0} 的测试模块失败："
+  ],
+  [
+    "Successfully installed provider: {0}",
+    "已成功安装内容源：{0}"
+  ],
+  [
+    "Failed to install provider {0}:",
+    "安装内容源 {0} 失败："
+  ],
+  [
+    "Uninstalled provider: {0}",
+    "已卸载内容源：{0}"
+  ],
+  [
+    "Successfully updated provider: {0}",
+    "已成功更新内容源：{0}"
+  ],
+  [
+    "Failed to update provider {0}:",
+    "更新内容源 {0} 失败："
+  ],
+  [
+    "No test module cache found for {0}, falling back to regular cache",
+    "未找到 {0} 的测试模块缓存，回退到常规缓存"
+  ],
+  [
+    "Loaded {0} installed providers",
+    "已加载 {0} 个已安装的内容源"
+  ],
+  [
+    "Loaded {0} available providers",
+    "已加载 {0} 个可用的内容源"
+  ],
+  [
+    "Test mode {0}",
+    "测试模式 {0}"
+  ],
+  [
+    "Failed to pre-fetch test module for {0}:",
+    "预取 {0} 的测试模块失败："
+  ],
+  [
+    "Background refreshed test module for: {0}",
+    "后台已刷新测试模块：{0}"
+  ],
+  [
+    "Failed to background refresh test module for {0}:",
+    "后台刷新 {0} 的测试模块失败："
+  ],
+  [
+    "Invalid provider value: {0}",
+    "无效的内容源值：{0}"
+  ],
+  [
+    "{0} (local)",
+    "{0}（本地）"
+  ],
+  [
+    "Provider \"{0}\" has invalid modules format",
+    "内容源「{0}」的模块格式无效"
+  ],
+  [
+    "Provider \"{0}\" has an empty or invalid \"{1}\" module",
+    "内容源「{0}」的「{1}」模块为空或无效"
+  ],
+  [
+    "Provider \"{0}\" module \"{1}\" exceeds the 2 MB limit",
+    "内容源「{0}」的「{1}」模块超过 2 MB 限制"
+  ],
+  [
+    "Provider \"{0}\" is missing required modules: {1}",
+    "内容源「{0}」缺少必需的模块：{1}"
+  ],
+  [
+    "Invalid provider value \"{0}\". Use letters, numbers, \"_\", \"-\", or \".\" only.",
+    "无效的内容源值「{0}」。只能使用字母、数字、\"_\"、\"-\" 或 \".\"。"
+  ],
+  [
+    "Provider \"{0}\" has an invalid path",
+    "内容源「{0}」的路径无效"
+  ],
+  [
+    "Duplicate provider \"{0}\" in JSON file.",
+    "JSON 文件中存在重复的内容源「{0}」。"
+  ],
+  [
+    "Connection to {0} failed. Try enabling DoH, WARP, or ByeDPI in Settings > DNS.",
+    "连接 {0} 失败。请尝试在设置 > DNS 中启用 DoH、WARP 或 ByeDPI。"
+  ],
+  [
+    "{0} may be blocked by your ISP. Try enabling WARP or ByeDPI in Settings > DNS.",
+    "{0} 可能被你的网络运营商屏蔽。请尝试在设置 > DNS 中启用 WARP 或 ByeDPI。"
+  ],
+  [
+    "{0} active downloads",
+    "{0} 个活动下载"
+  ],
+  [
+    "New episode: {0}",
+    "新单集：{0}"
+  ],
+  [
+    "{0} new episodes: {1}",
+    "{0} 个新单集：{1}"
+  ],
+  [
+    "Running the original bundle packaged in this app release (commit `{0}`).",
+    "正在运行随此应用版本打包的原始包（提交 `{0}`）。"
+  ],
+  [
+    "Installed OTA ({0})",
+    "已安装 OTA（{0}）"
+  ],
+  [
+    "Update ready ({0})",
+    "更新已就绪（{0}）"
+  ],
+  [
+    "Provider returned no {0}",
+    "内容源未返回 {0}"
+  ],
+  [
+    "Provider {0} {1} returned {2}, expected an array",
+    "内容源 {0} {1} 返回了 {2}，应为数组"
+  ],
+  [
+    "Invalid catalog module for provider: {0}",
+    "内容源的目录模块无效：{0}"
+  ],
+  [
+    "No posts module found for provider: {0}",
+    "未找到内容源的帖子模块：{0}"
+  ],
+  [
+    "Failed to get posts from provider: {0}",
+    "从内容源获取帖子失败：{0}"
+  ],
+  [
+    "Failed to search posts from provider: {0}",
+    "从内容源搜索帖子失败：{0}"
+  ],
+  [
+    "No meta data module found for provider: {0}",
+    "未找到内容源的元数据模块：{0}"
+  ],
+  [
+    "Failed to get metadata from provider: {0}",
+    "从内容源获取元数据失败：{0}"
+  ],
+  [
+    "No stream module found for provider: {0}",
+    "未找到内容源的播放源模块：{0}"
+  ],
+  [
+    "Failed to get stream from provider: {0}",
+    "从内容源获取播放源失败：{0}"
+  ],
+  [
+    "No episode links module found for provider: {0}",
+    "未找到内容源的单集链接模块：{0}"
+  ],
+  [
+    "Failed to get episodes from provider: {0}",
+    "从内容源获取剧集失败：{0}"
+  ],
+  [
+    "Provider {0} getSettingsSchema failed:",
+    "内容源 {0} 的 getSettingsSchema 失败："
+  ],
+  [
+    "Provider files are not synchronized: {0}.js {1}. Please retry after the source finishes updating.",
+    "内容源文件未同步：{0}.js {1}。请在内容源更新完成后重试。"
+  ],
+  [
+    "belongs to {0} v{1}, expected {2} v{3}",
+    "属于 {0} v{1}，应为 {2} v{3}"
+  ],
+  [
+    "Failed to fetch source {0} for updates:",
+    "获取 {0} 的内容源以进行更新失败："
+  ],
+  [
+    "Updating {0} provider{1}...",
+    "正在更新 {0} 个内容源{1}..."
+  ],
+  [
+    "{0} provider{1} updated: {2}",
+    "已更新 {0} 个内容源{1}：{2}"
+  ],
+  [
+    "{0} updated, {1} failed",
+    "{0} 个已更新，{1} 个失败"
+  ],
+  [
+    "Failed to update {0} provider{1}",
+    "更新 {0} 个内容源{1}失败"
+  ],
+  [
+    "WAF retry failed: HTTP {0}",
+    "WAF 重试失败：HTTP {0}"
+  ],
+  [
+    "Subtitle download failed ({0})",
+    "字幕下载失败（{0}）"
+  ],
+  [
+    "Invalid base32 character: {0}",
+    "无效的 base32 字符：{0}"
+  ],
+  [
+    "Invalid provider path: {0}",
+    "无效的内容源路径：{0}"
+  ],
+  [
+    "{0} Copy",
+    "{0} 复制"
+  ],
+  [
+    "{0} download{1}",
+    "{0} 个下载{1}"
+  ],
+  [
+    "Delete {0} downloads?",
+    "删除 {0} 个下载？"
+  ],
+  [
+    "Remove {0} from your device?",
+    "从你的设备中移除 {0}？"
+  ],
+  [
+    "{0} downloaded episodes",
+    "已下载 {0} 集"
+  ],
+  [
+    "{0} titles",
+    "{0} 部影片"
+  ],
+  [
+    "Delete {0}?",
+    "删除 {0}？"
+  ],
+  [
+    "{0} Titles",
+    "{0} 部影片"
+  ],
+  [
+    "Are you sure you want to permanently delete all downloaded files ({0} {1}) for {2} from your device storage?",
+    "确定要从设备存储中永久删除 {2} 的所有已下载文件（{0} {1}）吗？"
+  ],
+  [
+    "{0} watched ({1} of {2} videos)",
+    "已观看 {0}（{2} 个视频中的 {1} 个）"
+  ],
+  [
+    "{0} {1} · Largest first",
+    "{0} {1} · 从大到小"
+  ],
+  [
+    "{0} votes",
+    "{0} 票"
+  ],
+  [
+    "Trailer ({0}/{1})",
+    "预告片（{0}/{1}）"
+  ],
+  [
+    "{0} trailer",
+    "{0} 预告片"
+  ],
+  [
+    "{0} MB downloaded · buffer full",
+    "已下载 {0} MB · 缓冲已满"
+  ],
+  [
+    "{0} MB downloaded{1}",
+    "已下载 {0} MB{1}"
+  ],
+  [
+    "Playing local file: {0}",
+    "正在播放本地文件：{0}"
+  ],
+  [
+    "Playing local file: {0} (may need to be re-selected after closing the app)",
+    "正在播放本地文件：{0}（关闭应用后可能需要重新选择）"
+  ],
+  [
+    "Audio Track {0}",
+    "音轨 {0}"
+  ],
+  [
+    "Switching to {0} decoder",
+    "正在切换到 {0} 解码器"
+  ],
+  [
+    "Dialogue boost: {0}",
+    "对白增强：{0}"
+  ],
+  [
+    "Stable volume: {0}",
+    "稳定音量：{0}"
+  ],
+  [
+    "Change server ({0})",
+    "更换服务器（{0}）"
+  ],
+  [
+    "Audio track {0}",
+    "音轨 {0}"
+  ],
+  [
+    "Remove from {0}?",
+    "从 {0} 中移除？"
+  ],
+  [
+    "Forget {0} from Vega, including saved progress, metadata and links? Your files and online lists will stay untouched.",
+    "要从 Vega 中忘记 {0}（包括保存的进度、元数据和链接）吗？你的文件和在线列表不会受到影响。"
+  ],
+  [
+    "Remove {0} from {1}? Titles in other categories stay in your library.",
+    "要从 {1} 中移除 {0} 吗？其他分类中的影片会保留在媒体库中。"
+  ],
+  [
+    "Remove {0} from your library and all categories?",
+    "要从媒体库和所有分类中移除 {0} 吗？"
+  ],
+  [
+    "Share {0} list?",
+    "分享 {0} 列表？"
+  ],
+  [
+    "{0} is set to {1} on Trakt. Others may not be able to open this link unless you change its privacy on Trakt.",
+    "{0} 在 Trakt 上设为 {1}。除非你在 Trakt 上更改其隐私设置，否则其他人可能无法打开此链接。"
+  ],
+  [
+    "Library source: {0}. Switch source",
+    "媒体库来源：{0}。切换来源"
+  ],
+  [
+    "Edit {0}",
+    "编辑 {0}"
+  ],
+  [
+    "Search {0}",
+    "搜索 {0}"
+  ],
+  [
+    "Sort {0}",
+    "排序 {0}"
+  ],
+  [
+    "Remove {0}?",
+    "移除 {0}？"
+  ],
+  [
+    "Import {0} of {1}",
+    "正在导入 {0}/{1}"
+  ],
+  [
+    "Scanning {0}…",
+    "正在扫描 {0}…"
+  ],
+  [
+    "Search result: {0}",
+    "搜索结果：{0}"
+  ],
+  [
+    "Error fetching data for {0}:",
+    "获取 {0} 的数据时出错："
+  ],
+  [
+    "Retry failed ({0})",
+    "重试失败（{0}）"
+  ],
+  [
+    "{0} sources failed to search.",
+    "{0} 个源搜索失败。"
+  ],
+  [
+    "{0} MB downloaded",
+    "已下载 {0} MB"
+  ],
+  [
+    "{0}% downloaded",
+    "已下载 {0}%"
+  ],
+  [
+    "Incomplete APK download (HTTP {0})",
+    "APK 下载不完整（HTTP {0}）"
+  ],
+  [
+    "HTTP {0}",
+    "HTTP {0}"
+  ],
+  [
+    "GitHub release check failed with status {0}",
+    "GitHub 发布检查失败，状态码 {0}"
+  ],
+  [
+    "Update v{0} -> {1}",
+    "更新 v{0} -> {1}"
+  ],
+  [
+    "{0} more {1} to unlock internal channel",
+    "还需 {0} 个{1}即可解锁内部通道"
+  ],
+  [
+    "Receiver {0}: {1}",
+    "接收器 {0}：{1}"
+  ],
+  [
+    "Vega {0}",
+    "Vega {0}"
+  ],
+  [
+    "OTA {0} · Verified from GitHub",
+    "OTA {0} · 已通过 GitHub 验证"
+  ],
+  [
+    "{0} source",
+    "{0} 源"
+  ],
+  [
+    "{0} accent color",
+    "{0} 强调色"
+  ],
+  [
+    "{0} launcher icon",
+    "{0} 启动器图标"
+  ],
+  [
+    "{0} background",
+    "{0} 背景"
+  ],
+  [
+    "Memory for video loaded ahead of playback. This device: up to {0} MB for both buffers",
+    "播放前预加载视频所用的内存。此设备两个缓冲区合计最多 {0} MB"
+  ],
+  [
+    "{0} download details for {1}",
+    "{1} 的 {0} 下载详情"
+  ],
+  [
+    "Parts ({0}/{1})",
+    "分卷（{0}/{1}）"
+  ],
+  [
+    "Start {0} now",
+    "立即开始 {0}"
+  ],
+  [
+    "Pause download {0}",
+    "暂停下载 {0}"
+  ],
+  [
+    "Resume download {0}",
+    "继续下载 {0}"
+  ],
+  [
+    "Retry download {0}",
+    "重试下载 {0}"
+  ],
+  [
+    "Cancel download {0}",
+    "取消下载 {0}"
+  ],
+  [
+    "Resume {0} {1}",
+    "继续 {0} {1}"
+  ],
+  [
+    "Pause {0} {1}",
+    "暂停 {0} {1}"
+  ],
+  [
+    "Sort downloads, currently {0}",
+    "排序下载，当前为 {0}"
+  ],
+  [
+    "WARP connected (Port {0})",
+    "WARP 已连接（端口 {0}）"
+  ],
+  [
+    "WARP error: {0}",
+    "WARP 错误：{0}"
+  ],
+  [
+    "ByeDPI connected (Port {0})",
+    "ByeDPI 已连接（端口 {0}）"
+  ],
+  [
+    "ByeDPI error: {0}",
+    "ByeDPI 错误：{0}"
+  ],
+  [
+    "Remove missing download {0}",
+    "移除缺失的下载 {0}"
+  ],
+  [
+    "Update {0}",
+    "更新 {0}"
+  ],
+  [
+    "Install {0}",
+    "安装 {0}"
+  ],
+  [
+    "Settings for {0}",
+    "{0} 的设置"
+  ],
+  [
+    "Uninstall {0}",
+    "卸载 {0}"
+  ],
+  [
+    "Reset {0}?",
+    "重置 {0}？"
+  ],
+  [
+    "Are you sure you want to reset all settings and stored data for {0} to defaults?",
+    "确定要将 {0} 的所有设置和存储数据重置为默认值吗？"
+  ],
+  [
+    "Active sources ({0})",
+    "活动源（{0}）"
+  ],
+  [
+    "{0} {1} source",
+    "{0} {1} 源"
+  ],
+  [
+    "Remove {0} source",
+    "移除 {0} 源"
+  ],
+  [
+    "Custom key active ({0}...{1})",
+    "自定义密钥已启用（{0}...{1}）"
+  ],
+  [
+    "This restores {0}. Sections absent from the backup stay unchanged. Vega will restart after restoring.",
+    "这将恢复 {0}。备份中不存在的部分将保持不变。恢复后 Vega 将重新启动。"
+  ],
+  [
+    "Are you sure you want to uninstall {0}?",
+    "确定要卸载 {0} 吗？"
+  ],
+  [
+    "{0} was withdrawn by its author and is no longer listed. It still works from the installed copy, but it will not receive fixes or updates. Uninstalling it is recommended.",
+    "{0} 已被作者撤回，不再列出。已安装的副本仍可使用，但不会获得修复或更新。建议卸载。"
+  ],
+  [
+    "Check failed: {0}",
+    "检查失败：{0}"
+  ],
+  [
+    "{0} {1} tracked",
+    "已追踪 {0} {1}"
+  ],
+  [
+    "Show check error for {0}",
+    "显示 {0} 的检查错误"
+  ],
+  [
+    "Unfollow {0}",
+    "取消关注 {0}"
+  ],
+  [
+    "Found {0} new {1}",
+    "发现 {0} 个新{1}"
+  ],
+  [
+    "Checked {0}, {1} failed",
+    "已检查 {0} 个，{1} 个失败"
+  ],
+  [
+    "{0} · checked when Vega opens",
+    "{0} · 打开 Vega 时检查"
+  ],
+  [
+    "Last checked: {0}",
+    "上次检查：{0}"
+  ],
+  [
+    "Followed ({0})",
+    "已关注（{0}）"
+  ],
+  [
+    "{0} seconds",
+    "{0} 秒"
+  ],
+  [
+    "{0}s / swipe",
+    "{0} 秒 / 次滑动"
+  ],
+  [
+    "Swipe up on the right side of the player to boost volume up to {0}%",
+    "在播放器右侧向上滑动，可将音量提升至最高 {0}%"
+  ],
+  [
+    "Quality {0}",
+    "画质 {0}"
+  ],
+  [
+    "Updates {0}",
+    "更新 {0}"
+  ],
+  [
+    "Automatic updates: {0}",
+    "自动更新：{0}"
+  ],
+  [
+    "Delete {0} {1}?",
+    "删除 {0} {1}？"
+  ],
+  [
+    "Remove {0} from history",
+    "从历史记录中移除 {0}"
+  ]
+]

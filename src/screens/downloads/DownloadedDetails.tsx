@@ -8,11 +8,11 @@ import {useFocusEffect} from '@react-navigation/native';
 import {
   BackHandler,
   ScrollView,
-  Text,
+  
   View,
   findNodeHandle,
-  UIManager,
-} from 'react-native';
+  UIManager} from 'react-native';
+import {I18nText as Text} from '../../components/ui/I18nText';
 import type {DownloadsStackParamList, RootStackParamList} from '../../App';
 import ManagedEpisodeSelectionBar from '../../components/ManagedEpisodeSelectionBar';
 import AppDialog from '../../components/AppDialog';
@@ -43,6 +43,7 @@ import {useDownloadedTitleValidation} from '../../lib/hooks/useDownloadedTitleVa
 import DownloadedEpisodeControls from './components/DownloadedEpisodeControls';
 import DownloadedEpisodeRow from './components/DownloadedEpisodeRow';
 import {deleteDownloadedItemAndSubtitles} from './utils/deleteDownloadedItem';
+import {translate} from '../../lib/i18n';
 
 type DownloadedDetailsProps = CompositeScreenProps<
   NativeStackScreenProps<DownloadsStackParamList, 'DownloadedDetails'>,
@@ -335,7 +336,7 @@ const DownloadedFileDetails = ({navigation, route}: DownloadedDetailsProps) => {
           style={{backgroundColor: colors.background}}>
           {seasonOptions.length > 0 ? (
             <DropdownField
-              placeholder="Select Season"
+              placeholder={translate("Select Season")}
               options={seasonOptions}
               value={seasonOptions.find(
                 option => option.title === selectedSeason,

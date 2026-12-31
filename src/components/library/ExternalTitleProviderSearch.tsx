@@ -15,6 +15,7 @@ import {TVFocusable} from '../tv';
 import TVTextField from '../tv/TVTextField';
 import LoadingIndicator from '../ui/LoadingIndicator';
 import AppText from '../ui/Text';
+import {translate} from '../../lib/i18n';
 
 interface ExternalTitleProviderSearchProps {
   item: ExternalListRouteContext;
@@ -194,7 +195,7 @@ const ExternalTitleProviderSearch = ({
           value={searchQuery}
           onChangeText={setSearchQuery}
           onSubmitEditing={() => setSubmittedQuery(searchQuery.trim())}
-          placeholder="Search title…"
+          placeholder={translate("Search title…")}
           placeholderTextColor={colors.onSurfaceVariant}
           returnKeyType="search"
           style={{

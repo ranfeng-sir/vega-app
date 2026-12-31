@@ -29,6 +29,7 @@ import SettingsSwitchRow from '../../components/ui/SettingsSwitchRow';
 import SettingsSliderRow from '../../components/ui/SettingsSliderRow';
 import SettingsRow from '../../components/ui/SettingsRow';
 import BufferPreference from './components/BufferPreference';
+import {translate} from '../../lib/i18n';
 
 type Props = NativeStackScreenProps<SettingsStackParamList, 'PlayerSettings'>;
 export default function PlayerSettings({navigation}: Props) {
@@ -283,7 +284,7 @@ export default function PlayerSettings({navigation}: Props) {
               </AppText>
               <View style={{width: '100%', minHeight: 56, marginTop: 12}}>
                 <DropdownField
-                  placeholder="Default video fit"
+                  placeholder={translate("Default video fit")}
                   options={PLAYER_RESIZE_MODES}
                   value={PLAYER_RESIZE_MODES.find(
                     option => option.mode === defaultResizeMode,

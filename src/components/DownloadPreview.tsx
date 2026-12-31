@@ -1,6 +1,7 @@
 import {formatDownloadBytes} from '../lib/downloadFormatting';
 import React, {useEffect, useState} from 'react';
-import {Text, TouchableOpacity, View} from 'react-native';
+import { TouchableOpacity, View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import {BottomSheetScrollView} from '@gorhom/bottom-sheet';
 import type {DownloadStream} from '../lib/downloadOptions';
 import {multipartMinimum, probeDownload, type RangeInfo} from '../lib/downloadRangeProbe';

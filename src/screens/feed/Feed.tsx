@@ -65,6 +65,7 @@ import useNavigationPreferencesStore from '../../lib/zustand/navigationPreferenc
 import {useM3Colors} from '../../theme/M3PaletteContext';
 import {isLightHex} from '../../theme/seeds';
 import {useThemeBackdrop} from '../../theme/ThemeBackdropContext';
+import {translate} from '../../lib/i18n';
 
 const INITIAL_ACTIVE_ROWS = isTV ? 4 : 3;
 
@@ -791,7 +792,7 @@ const Feed = () => {
 
       {showSearch && searchOpen && (
         <SearchDialog
-          placeholder="Search TMDB"
+          placeholder={translate("Search TMDB")}
           initialQuery={searchQuery}
           onClose={() => setSearchOpen(false)}
           onSearch={setSearchQuery}

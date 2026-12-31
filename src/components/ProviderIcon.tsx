@@ -1,5 +1,6 @@
 import React, {useEffect, useState} from 'react';
-import {Image, Text, View} from 'react-native';
+import {Image,  View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 
 interface ProviderIconProps {
   uri?: string;

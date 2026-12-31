@@ -1,5 +1,6 @@
 import React from 'react';
-import {Modal, ScrollView, Text, View} from 'react-native';
+import {Modal, ScrollView,  View} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import {TVFocusable, TVFocusGuide} from './tv';
 import {isTV} from '../lib/tv/constants';

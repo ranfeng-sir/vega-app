@@ -21,6 +21,7 @@ import {useM3Colors} from '../theme/M3PaletteContext';
 import {runProviderSearches} from '../lib/search/runProviderSearches';
 import type {ProviderExtension} from '../lib/storage/extensionStorage';
 import {useFloatingTabBarInset} from '../components/navigation/FloatingTabBarInsetContext';
+import {translate} from '../lib/i18n';
 
 type Props = NativeStackScreenProps<SearchStackParamList, 'SearchResults'>;
 
@@ -336,7 +337,7 @@ const SearchResults = ({route, navigation}: Props): React.ReactElement => {
                 value={editQuery}
                 onChangeText={setEditQuery}
                 onSubmit={submitEditedSearch}
-                placeholder="Edit search"
+                placeholder={translate("Edit search")}
                 hasTVPreferredFocus={false}
               />
             </View>

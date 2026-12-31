@@ -1,5 +1,6 @@
 import React, {useMemo, useState} from 'react';
-import {Text, View} from 'react-native';
+import { View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import {buildSegmentCells} from '../../../lib/downloadSegmentMap';
 import {
   formatDownloadBytes,

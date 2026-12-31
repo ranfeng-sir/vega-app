@@ -1,6 +1,7 @@
 import React, {useMemo, useState} from 'react';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
-import {Text, View} from 'react-native';
+import { View} from 'react-native';
+import {I18nText as Text} from '../../../components/ui/I18nText';
 import {
   cancelDownload,
   pauseDownload,

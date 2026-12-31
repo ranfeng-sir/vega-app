@@ -2,11 +2,11 @@ import React from 'react';
 import {
   View,
   Button,
-  Text,
+  
   ScrollView,
   Dimensions,
-  Clipboard,
-} from 'react-native';
+  Clipboard} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import useThemeStore from '../lib/zustand/themeStore';
 import TVTouchable from './tv/TVTouchable';
 import Ionicons from '@expo/vector-icons/Ionicons';

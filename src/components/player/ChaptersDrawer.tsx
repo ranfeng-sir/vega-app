@@ -1,5 +1,6 @@
 import React, {useEffect, useRef} from 'react';
-import {FlatList, Pressable, StyleSheet, Text, View} from 'react-native';
+import {FlatList, Pressable, StyleSheet,  View} from 'react-native';
+import {I18nText as Text} from '../ui/I18nText';
 import Animated, {
   Easing,
   useAnimatedStyle,

@@ -2,7 +2,8 @@ import {downloadOptions, selectDownload, type DownloadStream} from '../lib/downl
 import DownloadPreview from './DownloadPreview';
 import {usesExternalApp} from '../lib/externalApps';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
-import {Platform, Text, TouchableOpacity, View, Modal, ScrollView, StyleSheet, UIManager, findNodeHandle, type StyleProp, type ViewStyle} from 'react-native';
+import {Platform,  TouchableOpacity, View, Modal, ScrollView, StyleSheet, UIManager, findNodeHandle, type StyleProp, type ViewStyle} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import {Toast} from '../platform/feedback';
 import {formatP2pText, isTorrentStream} from '../lib/torrentStream';
 import {splitStreamTags} from '../lib/streamTags';

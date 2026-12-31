@@ -5,7 +5,8 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import {Text, View} from 'react-native';
+import { View} from 'react-native';
+import {I18nText as Text} from '../../../ui/I18nText';
 import Animated, {
   Easing,
   useAnimatedStyle,

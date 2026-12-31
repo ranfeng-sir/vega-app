@@ -1,5 +1,6 @@
 export enum SettingsKeys {
   // UI preferences
+  LANGUAGE = 'language',
   PRIMARY_COLOR = 'primaryColor',
   IS_CUSTOM_THEME = 'isCustomTheme',
   THEME_MODE = 'themeMode',

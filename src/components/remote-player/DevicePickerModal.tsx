@@ -1,4 +1,5 @@
 import {isRemotePlaybackCanceled} from '../../lib/remote/remotePlaybackErrors';
+import {translate} from '../../lib/i18n';
 import React, {useEffect, useState} from 'react';
 import {ActivityIndicator, Alert, Clipboard, View, NativeModules, Platform} from 'react-native';
 import AppDialog from '../AppDialog';
@@ -186,7 +187,7 @@ export const DevicePickerModal: React.FC<DevicePickerModalProps> = ({
       {vegaReceivers.map(device=><View key={device.id} style={{flexDirection:'row',alignItems:'center'}}><View style={{flex:1,minWidth:0}}><RemoteSheetOption icon="television-play" title={device.name}
         supportingText={connectingId===device.id?(pairingState.pairing?'Confirm the number on your receiver…':'Connecting…'):device.paired?'Paired':'Available'}
         selected={connectedDevice?.type==='vega-cast'&&connectedDevice.id===device.id}
-        onPress={()=>{if(!pairingState.pairing)void handleSelectVega(device);}}/></View>{device.paired&&!(connectedDevice?.type==='vega-cast'&&connectedDevice.id===device.id)&&<IconButton icon="delete-outline" label={`Forget ${device.name}`} contentColor={colors.error} disabled={pairingState.pairing||connectingId===device.id} onPress={()=>Alert.alert('Forget receiver?',`Remove the saved pairing for ${device.name}? You will need to pair again. Current playback will continue.`,[{text:'Cancel',style:'cancel'},{text:'Forget',style:'destructive',onPress:()=>vegaCastService.forget(device.id)}])}/>}</View>)}
+        onPress={()=>{if(!pairingState.pairing)void handleSelectVega(device);}}/></View>{device.paired&&!(connectedDevice?.type==='vega-cast'&&connectedDevice.id===device.id)&&<IconButton icon="delete-outline" label={`Forget ${device.name}`} contentColor={colors.error} disabled={pairingState.pairing||connectingId===device.id} onPress={()=>Alert.alert(translate('Forget receiver?'),translate(`Remove the saved pairing for ${device.name}? You will need to pair again. Current playback will continue.`),[{text:translate('Cancel'),style:'cancel'},{text:translate('Forget'),style:'destructive',onPress:()=>vegaCastService.forget(device.id)}])}/>}</View>)}
       {!vegaReceivers.length&&<RemoteSheetEmpty text={discoveringVega?'Searching for Vega Cast receivers…':'No receivers found'}/>}
       <View style={{paddingHorizontal:16,paddingTop:8,paddingBottom:16,gap:10}}>
         {!!pairingState.confirmation&&pairingState.pairing&&<AppText role="bodyMedium" style={{color:colors.primary}}>Confirm {pairingState.confirmation} on receiver</AppText>}

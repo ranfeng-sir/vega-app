@@ -12,10 +12,10 @@ import {
   Pressable,
   ScrollView,
   StyleSheet,
-  Text,
+  
   useWindowDimensions,
-  View,
-} from 'react-native';
+  View} from 'react-native';
+import {I18nText as Text} from '../../ui/I18nText';
 import {TVFocusable, TVFocusGuide} from '../../tv';
 
 type HdrStatus = {

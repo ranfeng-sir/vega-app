@@ -4,10 +4,10 @@ import {
   Animated,
   Keyboard,
   StyleSheet,
-  Text,
+  
   View,
-  useWindowDimensions,
-} from 'react-native';
+  useWindowDimensions} from 'react-native';
+import {I18nText as Text} from './ui/I18nText';
 import {BlurView} from 'expo-blur';
 import LinearGradient from 'react-native-linear-gradient';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';

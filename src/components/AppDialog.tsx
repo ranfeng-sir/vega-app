@@ -11,9 +11,11 @@ import {
   TextButton,
 } from '@expo/ui/jetpack-compose';
 import React from 'react';
-import {ScrollView, Text as ReactNativeText, View} from 'react-native';
+import {ScrollView,  View} from 'react-native';
+import {I18nText as ReactNativeText} from './ui/I18nText';
 import Markdown from 'react-native-markdown-display';
 import {useM3Colors, useM3HostTheme} from '../theme/M3PaletteContext';
+import {translate, useLanguage} from '../lib/i18n';
 import {isTV} from '../lib/tv';
 import {TVFocusable} from './tv/TVFocusable';
 import AppDialogModal, {
@@ -44,9 +46,13 @@ const AppDialogCompose = ({
   dismissible = true,
   onDismiss,
 }: AppDialogProps) => {
+  useLanguage();
   const appearance = variantStyles[variant];
   const colors = useM3Colors();
   const hostTheme = useM3HostTheme();
+  const titleText = translate(title);
+  const messageText = translate(message);
+  const actionLabel = (label: string) => translate(label);
   const iconColor = colors[appearance.colorRole];
   const confirmAction = actions[actions.length - 1];
   const secondaryActions = actions.slice(0, -1);
@@ -88,7 +94,7 @@ const AppDialogCompose = ({
         <Text
           color={String(color)}
           style={{typography: 'labelLarge', fontWeight: '700'}}>
-          {action.label}
+          {actionLabel(action.label)}
         </Text>
       </TextButton>
     );
@@ -101,7 +107,7 @@ const AppDialogCompose = ({
   const dismissCheckbox = dismissOption ? (
     <TVFocusable
       onPress={() => setCheckedOption(checked ? undefined : dismissOption)}
-      accessibilityLabel={dismissOption.label}
+      accessibilityLabel={actionLabel(dismissOption.label)}
       accessibilityRole="checkbox"
       accessibilityState={{checked}}
       registerScreenFocus={false}
@@ -112,7 +118,7 @@ const AppDialogCompose = ({
         color={checked ? colors.primary : colors.onSurfaceVariant}
       />
       <ReactNativeText style={{color: colors.onSurface, flexShrink: 1}}>
-        {dismissOption.label}
+        {actionLabel(dismissOption.label)}
       </ReactNativeText>
     </TVFocusable>
   ) : null;
@@ -158,7 +164,7 @@ const AppDialogCompose = ({
                     marginLeft: 10,
                     textAlign: 'left',
                   }}>
-                  {title}
+                  {titleText}
                 </ReactNativeText>
               </View>
             </RNHostView>
@@ -204,7 +210,7 @@ const AppDialogCompose = ({
                         ordered_list: {marginVertical: 4},
                         paragraph: {marginBottom: 8, marginTop: 0},
                       }}>
-                      {message}
+                      {messageText}
                     </Markdown>
                   </View>
                 </ScrollView>
@@ -216,7 +222,7 @@ const AppDialogCompose = ({
                     <ReactNativeText
                       testID="app-dialog-message"
                       style={{color: colors.onSurfaceVariant, fontSize: 14}}>
-                      {message}
+                      {messageText}
                     </ReactNativeText>
                   </ScrollView>
                 </RNHostView>
